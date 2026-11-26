@@ -62,28 +62,3 @@ Per tant, el model lògic no segueix necessàriament una única cadena lineal, j
 
 En conjunt, el projecte busca utilitzar la tecnologia i la informació geogràfica per facilitar decisions de mobilitat més eficients i sostenibles a la ciutat de Barcelona.
 
-## 3. Esquema visual del model lògic
-Perquè quedi encara més clar el model del treball, a continuació exposem un model lògic aplicat al nostre exemple: 
-
-# 1. INPUTS — Recursos
-5 membres · Temps · Eines de programació · Dades geogràfiques · Dades de transport
-
-# 2. ACTIVITATS
-Disseny web · Geolocalització · Càlcul de rutes · Integració de dades · Carpooling · Proves
-
-# 3. OUTPUTS — Productes
-Web funcional · Comparador de transports · Mapa interactiu · Sistema de cotxe compartit · Documentació
-
-# 4. OUTCOMES — Resultats
-Millor planificació · Més informació · Més oportunitats de compartir vehicle · Major coneixement d'alternatives sostenibles
-
-# 5. IMPACTE
-Menys cotxes individuals · Menys congestió · Menys emissions · Mobilitat urbana més sostenible
-
-# Aspectes importants a tenir en compte
-Primer de tot, no confondre els outputs amb els outcomes. Per exemple, tenir un sistema de carpooling és un output, però, aconseguir que els usuaris trobin persones amb qui compartir vehicle és un outcome.
-
-No es poden prometre impactes que encara no es poden demostrar ni es pot afirmar que es reduirà un 20% la contaminació de Barcelona si només hem desenvolupat un prototip.
-
-És important diferenciar les metes del projecte de les metes d'impacte. 
-Les metes del prototip sí que depenen directament del nostre treball. En canvi, les metes de reducció del trànsit o de contaminació, depenen també de la quantitat d'usuaris i del comportament dels ciutadans.
