@@ -54,7 +54,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792320",
-				"TOOLTIP" : "Carril bici unidireccional EscÃ²cia"
+				"TOOLTIP" : "Carril bici unidireccional Escòcia"
 			}
 		},
 		{
@@ -70,7 +70,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792321",
-				"TOOLTIP" : "Carril bici unidireccional EnllaÃ§ ProvenÃ§a - Sardenya"
+				"TOOLTIP" : "Carril bici unidireccional Enllaç Provença - Sardenya"
 			}
 		},
 		{
@@ -86,7 +86,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792322",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ Meridiana - AragÃ³"
+				"TOOLTIP" : "Carril bici unidireccional Connexió Meridiana - Aragó"
 			}
 		},
 		{
@@ -119,7 +119,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792324",
-				"TOOLTIP" : "Carril bici unidireccional Carrer de NÃ pols"
+				"TOOLTIP" : "Carril bici unidireccional Carrer de Nàpols"
 			}
 		},
 		{
@@ -173,7 +173,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792306",
-				"TOOLTIP" : "Carril bici unidireccional NÃ pols"
+				"TOOLTIP" : "Carril bici unidireccional Nàpols"
 			}
 		},
 		{
@@ -230,7 +230,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792309",
-				"TOOLTIP" : "Carril bici unidireccional IndependÃ¨ncia"
+				"TOOLTIP" : "Carril bici unidireccional Independència"
 			}
 		},
 		{
@@ -304,7 +304,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792313",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ pg Sant Joan - ProvenÃ§a"
+				"TOOLTIP" : "Carril bici unidireccional Connexió pg Sant Joan - Provença"
 			}
 		},
 		{
@@ -361,7 +361,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792315",
-				"TOOLTIP" : "Carril bici unidireccional Cruilla pg Sant Joan - DiputaciÃ³"
+				"TOOLTIP" : "Carril bici unidireccional Cruilla pg Sant Joan - Diputació"
 			}
 		},
 		{
@@ -414,7 +414,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792317",
-				"TOOLTIP" : "Carril bici unidireccional EscÃ²cia"
+				"TOOLTIP" : "Carril bici unidireccional Escòcia"
 			}
 		},
 		{
@@ -430,7 +430,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792318",
-				"TOOLTIP" : "Carril bici unidireccional ConcepciÃ³n Arenal"
+				"TOOLTIP" : "Carril bici unidireccional Concepción Arenal"
 			}
 		},
 		{
@@ -479,7 +479,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792293",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ pg Sant Joan - AragÃ³"
+				"TOOLTIP" : "Carril bici unidireccional Connexió pg Sant Joan - Aragó"
 			}
 		},
 		{
@@ -523,7 +523,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792294",
-				"TOOLTIP" : "Carril bici unidireccional Carrer IndependÃ¨ncia"
+				"TOOLTIP" : "Carril bici unidireccional Carrer Independència"
 			}
 		},
 		{
@@ -541,7 +541,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792295",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ av Vallcarca amb Esteve Terrades"
+				"TOOLTIP" : "Carril bici unidireccional Connexió av Vallcarca amb Esteve Terrades"
 			}
 		},
 		{
@@ -577,7 +577,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792297",
-				"TOOLTIP" : "Carril bici unidireccional Santa Fe de Nou MÃ¨xic"
+				"TOOLTIP" : "Carril bici unidireccional Santa Fe de Nou Mèxic"
 			}
 		},
 		{
@@ -598,7 +598,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792298",
-				"TOOLTIP" : "Carril bici unidireccional Mallorca (tram SicÃ­lia - Urgell)"
+				"TOOLTIP" : "Carril bici unidireccional Mallorca (tram Sicília - Urgell)"
 			}
 		},
 		{
@@ -651,7 +651,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792301",
-				"TOOLTIP" : "Carril bici unidireccional EnllaÃ§ QuÃ­mica - av Carrilet"
+				"TOOLTIP" : "Carril bici unidireccional Enllaç Química - av Carrilet"
 			}
 		},
 		{
@@ -828,7 +828,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792283",
-				"TOOLTIP" : "Carril bici unidireccional Urquinaona sentit BesÃ²s"
+				"TOOLTIP" : "Carril bici unidireccional Urquinaona sentit Besòs"
 			}
 		},
 		{
@@ -869,7 +869,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792285",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ Amadeu Oller - Mineria"
+				"TOOLTIP" : "Carril bici unidireccional Connexió Amadeu Oller - Mineria"
 			}
 		},
 		{
@@ -885,7 +885,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792286",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ Mineria - Amadeu Oller "
+				"TOOLTIP" : "Carril bici unidireccional Connexió Mineria - Amadeu Oller "
 			}
 		},
 		{
@@ -902,7 +902,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792287",
-				"TOOLTIP" : "Carril bici unidireccional Gran Via Corts Catalanes  sentit BesÃ²s (tram 1)"
+				"TOOLTIP" : "Carril bici unidireccional Gran Via Corts Catalanes  sentit Besòs (tram 1)"
 			}
 		},
 		{
@@ -918,7 +918,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792288",
-				"TOOLTIP" : "Carril bici unidireccional Gran Via Corts Catalanes sentit BesÃ²s (tram 2)"
+				"TOOLTIP" : "Carril bici unidireccional Gran Via Corts Catalanes sentit Besòs (tram 2)"
 			}
 		},
 		{
@@ -942,7 +942,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792289",
-				"TOOLTIP" : "Carril bici unidireccional Gran Via Corts Catalanes sentit BesÃ²s (tram 3)"
+				"TOOLTIP" : "Carril bici unidireccional Gran Via Corts Catalanes sentit Besòs (tram 3)"
 			}
 		},
 		{
@@ -958,7 +958,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792290",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ carrer de TrajÃ "
+				"TOOLTIP" : "Carril bici unidireccional Connexió carrer de Trajà"
 			}
 		},
 		{
@@ -987,7 +987,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792291",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ carretera de la Bordeta - Gran Via Corts Catalanes sentit Llobre"
+				"TOOLTIP" : "Carril bici unidireccional Connexió carretera de la Bordeta - Gran Via Corts Catalanes sentit Llobre"
 			}
 		},
 		{
@@ -1231,7 +1231,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792276",
-				"TOOLTIP" : "Carril bici unidireccional SicÃ­lia (tram1)"
+				"TOOLTIP" : "Carril bici unidireccional Sicília (tram1)"
 			}
 		},
 		{
@@ -1247,7 +1247,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792277",
-				"TOOLTIP" : "Carril bici unidireccional SicÃ­lia (tram2)"
+				"TOOLTIP" : "Carril bici unidireccional Sicília (tram2)"
 			}
 		},
 		{
@@ -1351,7 +1351,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792262",
-				"TOOLTIP" : "Carril bici unidireccional Via Augusta lateral BesÃ²s"
+				"TOOLTIP" : "Carril bici unidireccional Via Augusta lateral Besòs"
 			}
 		},
 		{
@@ -1557,7 +1557,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792254",
-				"TOOLTIP" : "Carril bici unidireccional Ronda GuinardÃ³ - sentit BesÃ²s"
+				"TOOLTIP" : "Carril bici unidireccional Ronda Guinardó - sentit Besòs"
 			}
 		},
 		{
@@ -1574,7 +1574,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792255",
-				"TOOLTIP" : "Carril bici unidireccional Ronda GuinardÃ³ - sentit Llobregat"
+				"TOOLTIP" : "Carril bici unidireccional Ronda Guinardó - sentit Llobregat"
 			}
 		},
 		{
@@ -1598,7 +1598,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792256",
-				"TOOLTIP" : "Carril bici unidireccional Ronda GuindardÃ³ - sentit Llobregat"
+				"TOOLTIP" : "Carril bici unidireccional Ronda Guindardó - sentit Llobregat"
 			}
 		},
 		{
@@ -1614,7 +1614,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792257",
-				"TOOLTIP" : "Carril bici unidireccional bike-link carrer Joan GÃ¼ell"
+				"TOOLTIP" : "Carril bici unidireccional bike-link carrer Joan Güell"
 			}
 		},
 		{
@@ -1648,7 +1648,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792259",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ carrer Vallmajor"
+				"TOOLTIP" : "Carril bici unidireccional Connexió carrer Vallmajor"
 			}
 		},
 		{
@@ -1664,7 +1664,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792260",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ carrer de SantalÃ³"
+				"TOOLTIP" : "Carril bici unidireccional Connexió carrer de Santaló"
 			}
 		},
 		{
@@ -1680,7 +1680,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792261",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ Alfons XII"
+				"TOOLTIP" : "Carril bici unidireccional Connexió Alfons XII"
 			}
 		},
 		{
@@ -1782,7 +1782,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792245",
-				"TOOLTIP" : "Carril bici unidireccional Carrer ValÃ¨ncia - tram Tarragona - Viladomat"
+				"TOOLTIP" : "Carril bici unidireccional Carrer València - tram Tarragona - Viladomat"
 			}
 		},
 		{
@@ -1815,7 +1815,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792247",
-				"TOOLTIP" : "Carril bici unidireccional Carrer Mossen QuintÃ­ MallofrÃ©"
+				"TOOLTIP" : "Carril bici unidireccional Carrer Mossen Quintí Mallofré"
 			}
 		},
 		{
@@ -1831,7 +1831,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792248",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ ValÃ¨nca - VilamarÃ­"
+				"TOOLTIP" : "Carril bici unidireccional Connexió Valènca - Vilamarí"
 			}
 		},
 		{
@@ -1874,7 +1874,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792249",
-				"TOOLTIP" : "Carril bici unidireccional Carrer AragÃ³"
+				"TOOLTIP" : "Carril bici unidireccional Carrer Aragó"
 			}
 		},
 		{
@@ -1896,7 +1896,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792250",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³  AragÃ³ - Tallagona sentit muntanya"
+				"TOOLTIP" : "Carril bici unidireccional Connexió  Aragó - Tallagona sentit muntanya"
 			}
 		},
 		{
@@ -1912,7 +1912,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792251",
-				"TOOLTIP" : "Carril bici unidireccional Ã€ngel GuimerÃ "
+				"TOOLTIP" : "Carril bici unidireccional Àngel Guimerà"
 			}
 		},
 		{
@@ -1971,7 +1971,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792231",
-				"TOOLTIP" : "Carril bici unidireccional Pas Diagonal Cic Oros (besÃ²s)"
+				"TOOLTIP" : "Carril bici unidireccional Pas Diagonal Cic Oros (besòs)"
 			}
 		},
 		{
@@ -1990,7 +1990,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792232",
-				"TOOLTIP" : "Carril bici unidireccional connexiÃ³ Sant AdriÃ "
+				"TOOLTIP" : "Carril bici unidireccional connexió Sant Adrià"
 			}
 		},
 		{
@@ -2026,7 +2026,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792233",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ Sant AdriÃ "
+				"TOOLTIP" : "Carril bici unidireccional Connexió Sant Adrià"
 			}
 		},
 		{
@@ -2045,7 +2045,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792234",
-				"TOOLTIP" : "Carril bici unidireccional GlÃ²ries - lateral muntanya Gran Via"
+				"TOOLTIP" : "Carril bici unidireccional Glòries - lateral muntanya Gran Via"
 			}
 		},
 		{
@@ -2063,7 +2063,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792235",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ Verdaguer "
+				"TOOLTIP" : "Carril bici unidireccional Connexió Verdaguer "
 			}
 		},
 		{
@@ -2082,7 +2082,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792236",
-				"TOOLTIP" : "Carril bici unidireccional Carrer de RosellÃ³"
+				"TOOLTIP" : "Carril bici unidireccional Carrer de Roselló"
 			}
 		},
 		{
@@ -2126,7 +2126,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792238",
-				"TOOLTIP" : "Carril bici unidireccional Eix RossellÃ³ - Freser - pg Maragall sentit muntanya"
+				"TOOLTIP" : "Carril bici unidireccional Eix Rosselló - Freser - pg Maragall sentit muntanya"
 			}
 		},
 		{
@@ -2191,7 +2191,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792240",
-				"TOOLTIP" : "Carril bici unidireccional MartÃ­ codolar"
+				"TOOLTIP" : "Carril bici unidireccional Martí codolar"
 			}
 		},
 		{
@@ -2244,7 +2244,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792218",
-				"TOOLTIP" : "Carril bici unidireccional EnllaÃ§ pg Santa Coloma - av Meridiana"
+				"TOOLTIP" : "Carril bici unidireccional Enllaç pg Santa Coloma - av Meridiana"
 			}
 		},
 		{
@@ -2302,7 +2302,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792220",
-				"TOOLTIP" : "Carril bici unidireccional Via JÃºÃ­lia senti BesÃ²s"
+				"TOOLTIP" : "Carril bici unidireccional Via Júília senti Besòs"
 			}
 		},
 		{
@@ -2319,7 +2319,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792221",
-				"TOOLTIP" : "Carril bici unidireccional Via JÃºlia (vorera)"
+				"TOOLTIP" : "Carril bici unidireccional Via Júlia (vorera)"
 			}
 		},
 		{
@@ -2339,7 +2339,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792222",
-				"TOOLTIP" : "Carril bici unidireccional EnllaÃ§ pl RepÃºblica"
+				"TOOLTIP" : "Carril bici unidireccional Enllaç pl República"
 			}
 		},
 		{
@@ -2363,7 +2363,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792223",
-				"TOOLTIP" : "Carril bici unidireccional ValÃ¨ncia - tram 2"
+				"TOOLTIP" : "Carril bici unidireccional València - tram 2"
 			}
 		},
 		{
@@ -2396,7 +2396,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792225",
-				"TOOLTIP" : "Carril bici unidireccional PlaÃ§a del Doctor Letamendi"
+				"TOOLTIP" : "Carril bici unidireccional Plaça del Doctor Letamendi"
 			}
 		},
 		{
@@ -2451,7 +2451,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792227",
-				"TOOLTIP" : "Carril bici unidireccional AragÃ³ (tram Meridiana - Marina)"
+				"TOOLTIP" : "Carril bici unidireccional Aragó (tram Meridiana - Marina)"
 			}
 		},
 		{
@@ -2474,7 +2474,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792228",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ passeig de GrÃ cia lateral Llobregat - Gran Via"
+				"TOOLTIP" : "Carril bici unidireccional Connexió passeig de Gràcia lateral Llobregat - Gran Via"
 			}
 		},
 		{
@@ -2492,7 +2492,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792229",
-				"TOOLTIP" : "Carril bici unidireccional EnllaÃ§ carrer de la Vinya - ronda GuinardÃ³ "
+				"TOOLTIP" : "Carril bici unidireccional Enllaç carrer de la Vinya - ronda Guinardó "
 			}
 		},
 		{
@@ -2515,7 +2515,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792205",
-				"TOOLTIP" : "Carril bici unidireccional DiputaciÃ³"
+				"TOOLTIP" : "Carril bici unidireccional Diputació"
 			}
 		},
 		{
@@ -2702,7 +2702,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792214",
-				"TOOLTIP" : "Carril bici unidireccional Meridiana Pujades- GlÃ²ries Llobregat "
+				"TOOLTIP" : "Carril bici unidireccional Meridiana Pujades- Glòries Llobregat "
 			}
 		},
 		{
@@ -2748,7 +2748,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792215",
-				"TOOLTIP" : "Carril bici unidireccional AragÃ³ - Guipuzcuoa  mar"
+				"TOOLTIP" : "Carril bici unidireccional Aragó - Guipuzcuoa  mar"
 			}
 		},
 		{
@@ -2929,7 +2929,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792197",
-				"TOOLTIP" : "Carril bici unidireccional Carrer RossellÃ² i Porcel"
+				"TOOLTIP" : "Carril bici unidireccional Carrer Rossellò i Porcel"
 			}
 		},
 		{
@@ -2971,7 +2971,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792199",
-				"TOOLTIP" : "Carril bici unidireccional Josep Tarradellas - BesÃ³s"
+				"TOOLTIP" : "Carril bici unidireccional Josep Tarradellas - Besós"
 			}
 		},
 		{
@@ -2993,7 +2993,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792200",
-				"TOOLTIP" : "Carril bici unidireccional Rbla Raval BesÃ³s"
+				"TOOLTIP" : "Carril bici unidireccional Rbla Raval Besós"
 			}
 		},
 		{
@@ -3009,7 +3009,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792201",
-				"TOOLTIP" : "Carril bici unidireccional Mendez NuÃ±ez"
+				"TOOLTIP" : "Carril bici unidireccional Mendez Nuñez"
 			}
 		},
 		{
@@ -3042,7 +3042,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792203",
-				"TOOLTIP" : "Carril bici unidireccional Ronda del GuinardÃ³"
+				"TOOLTIP" : "Carril bici unidireccional Ronda del Guinardó"
 			}
 		},
 		{
@@ -3118,7 +3118,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792179",
-				"TOOLTIP" : "Carril bici unidireccional Carrer de ParÃ­s "
+				"TOOLTIP" : "Carril bici unidireccional Carrer de París "
 			}
 		},
 		{
@@ -3239,7 +3239,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792185",
-				"TOOLTIP" : "Carril bici unidireccional EnllaÃ§ Sardenya - Pujades"
+				"TOOLTIP" : "Carril bici unidireccional Enllaç Sardenya - Pujades"
 			}
 		},
 		{
@@ -3265,7 +3265,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792186",
-				"TOOLTIP" : "Carril bici unidireccional Roger de LlÃºria"
+				"TOOLTIP" : "Carril bici unidireccional Roger de Llúria"
 			}
 		},
 		{
@@ -3290,7 +3290,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792187",
-				"TOOLTIP" : "Carril bici unidireccional Sradenya entre rda GuinardÃ­ i ProvenÃ§a"
+				"TOOLTIP" : "Carril bici unidireccional Sradenya entre rda Guinardí i Provença"
 			}
 		},
 		{
@@ -4537,7 +4537,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792189",
-				"TOOLTIP" : "Carril bici unidireccional Pl Sant GregÃ²rio Taumaturg"
+				"TOOLTIP" : "Carril bici unidireccional Pl Sant Gregòrio Taumaturg"
 			}
 		},
 		{
@@ -5181,7 +5181,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792170",
-				"TOOLTIP" : "Carril bici unidireccional Rotonda Gregorio MaraÃ±on - Aristides Maillol  "
+				"TOOLTIP" : "Carril bici unidireccional Rotonda Gregorio Marañon - Aristides Maillol  "
 			}
 		},
 		{
@@ -5199,7 +5199,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792171",
-				"TOOLTIP" : "Carril bici unidireccional EnllaÃ§ passeig de Sant Joan - carrer ProvenÃ§a"
+				"TOOLTIP" : "Carril bici unidireccional Enllaç passeig de Sant Joan - carrer Provença"
 			}
 		},
 		{
@@ -5252,7 +5252,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792173",
-				"TOOLTIP" : "Carril bici unidireccional Carrer de ParÃ­s"
+				"TOOLTIP" : "Carril bici unidireccional Carrer de París"
 			}
 		},
 		{
@@ -5308,7 +5308,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792175",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ Paris - Urgell"
+				"TOOLTIP" : "Carril bici unidireccional Connexió Paris - Urgell"
 			}
 		},
 		{
@@ -5326,7 +5326,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792176",
-				"TOOLTIP" : "Carril bici unidireccional Carrer NÃ pols"
+				"TOOLTIP" : "Carril bici unidireccional Carrer Nàpols"
 			}
 		},
 		{
@@ -5404,7 +5404,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792155",
-				"TOOLTIP" : "Carril bici unidireccional Creuament pg GrÃ cia - GV Corts Catalanes"
+				"TOOLTIP" : "Carril bici unidireccional Creuament pg Gràcia - GV Corts Catalanes"
 			}
 		},
 		{
@@ -5458,7 +5458,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792158",
-				"TOOLTIP" : "Carril bici unidireccional  EnllaÃ§ unidireccional Marina - ProvenÃ§a"
+				"TOOLTIP" : "Carril bici unidireccional  Enllaç unidireccional Marina - Provença"
 			}
 		},
 		{
@@ -5988,7 +5988,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792160",
-				"TOOLTIP" : "Carril bici unidireccional AccÃ©s Meridiana Nord - rotonda Almogavers"
+				"TOOLTIP" : "Carril bici unidireccional Accés Meridiana Nord - rotonda Almogavers"
 			}
 		},
 		{
@@ -6057,7 +6057,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792163",
-				"TOOLTIP" : "Carril bici unidireccional Av. MartÃ­-Codolar"
+				"TOOLTIP" : "Carril bici unidireccional Av. Martí-Codolar"
 			}
 		},
 		{
@@ -6103,7 +6103,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792165",
-				"TOOLTIP" : "Carril bici unidireccional AragÃ³ - Guipuzcoa muntanya"
+				"TOOLTIP" : "Carril bici unidireccional Aragó - Guipuzcoa muntanya"
 			}
 		},
 		{
@@ -6280,7 +6280,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792148",
-				"TOOLTIP" : "Carril bici unidireccional CruÃ¯lla Pg Sant Joan - Consell de Cent"
+				"TOOLTIP" : "Carril bici unidireccional Cruïlla Pg Sant Joan - Consell de Cent"
 			}
 		},
 		{
@@ -6296,7 +6296,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792149",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ ConcepciÃ³ arenal"
+				"TOOLTIP" : "Carril bici unidireccional Connexió Concepció arenal"
 			}
 		},
 		{
@@ -6424,7 +6424,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792132",
-				"TOOLTIP" : "Carril bici unidireccional pg Sant Joan  (tram pare Claret - travessera de GrÃ cia)"
+				"TOOLTIP" : "Carril bici unidireccional pg Sant Joan  (tram pare Claret - travessera de Gràcia)"
 			}
 		},
 		{
@@ -6440,7 +6440,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792133",
-				"TOOLTIP" : "Carril bici unidireccional EnllaÃ§ pg Sant Joan - travessera de GrÃ cia"
+				"TOOLTIP" : "Carril bici unidireccional Enllaç pg Sant Joan - travessera de Gràcia"
 			}
 		},
 		{
@@ -6576,7 +6576,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792140",
-				"TOOLTIP" : "Carril bici unidireccional av Tarradellas - banda BesÃ²s"
+				"TOOLTIP" : "Carril bici unidireccional av Tarradellas - banda Besòs"
 			}
 		},
 		{
@@ -7331,7 +7331,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792142",
-				"TOOLTIP" : "Carril bici unidireccional Rotonda connexiÃ³ av Xile - av Manuel AzaÃ±a"
+				"TOOLTIP" : "Carril bici unidireccional Rotonda connexió av Xile - av Manuel Azaña"
 			}
 		},
 		{
@@ -7397,7 +7397,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792143",
-				"TOOLTIP" : "Carril bici unidireccional eix Mineria - pl MatemÃ tiques"
+				"TOOLTIP" : "Carril bici unidireccional eix Mineria - pl Matemàtiques"
 			}
 		},
 		{
@@ -7417,7 +7417,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792116",
-				"TOOLTIP" : "Carril bici unidireccional Gran Via Tetuan - GlÃ²ries muntanya"
+				"TOOLTIP" : "Carril bici unidireccional Gran Via Tetuan - Glòries muntanya"
 			}
 		},
 		{
@@ -7438,7 +7438,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792117",
-				"TOOLTIP" : "Carril bici unidireccional Gran via pg GrÃ cia - Tetuan mar"
+				"TOOLTIP" : "Carril bici unidireccional Gran via pg Gràcia - Tetuan mar"
 			}
 		},
 		{
@@ -7456,7 +7456,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792118",
-				"TOOLTIP" : "Carril bici unidireccional Gran Via Pg GrÃ cia - Tetuan muntanya"
+				"TOOLTIP" : "Carril bici unidireccional Gran Via Pg Gràcia - Tetuan muntanya"
 			}
 		},
 		{
@@ -7496,7 +7496,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792120",
-				"TOOLTIP" : "Carril bici unidireccional ConnexiÃ³ Consell de Cent - Marina"
+				"TOOLTIP" : "Carril bici unidireccional Connexió Consell de Cent - Marina"
 			}
 		},
 		{
@@ -7515,7 +7515,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792121",
-				"TOOLTIP" : "Carril bici unidireccional LluÃ­s Companys - BesÃ³s"
+				"TOOLTIP" : "Carril bici unidireccional Lluís Companys - Besós"
 			}
 		},
 		{
@@ -7533,7 +7533,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792122",
-				"TOOLTIP" : "Carril bici unidireccional LluÃ­s Companys - Llobregat"
+				"TOOLTIP" : "Carril bici unidireccional Lluís Companys - Llobregat"
 			}
 		},
 		{
@@ -7549,7 +7549,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792123",
-				"TOOLTIP" : "Carril bici unidireccional pg LluÃ­s Companys - Llobregat"
+				"TOOLTIP" : "Carril bici unidireccional pg Lluís Companys - Llobregat"
 			}
 		},
 		{
@@ -7601,7 +7601,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792126",
-				"TOOLTIP" : "Carril bici unidireccional Av Diagonal - pl Francesc MaciÃ  - pg GrÃ cia 1"
+				"TOOLTIP" : "Carril bici unidireccional Av Diagonal - pl Francesc Macià - pg Gràcia 1"
 			}
 		},
 		{
@@ -7620,7 +7620,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792127",
-				"TOOLTIP" : "Carril bici unidireccional Av Diagonal - pl Francesc MaciÃ  - pg GrÃ cia 2"
+				"TOOLTIP" : "Carril bici unidireccional Av Diagonal - pl Francesc Macià - pg Gràcia 2"
 			}
 		},
 		{
@@ -7682,7 +7682,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792130",
-				"TOOLTIP" : "Carril bici unidireccional av Diagonal pg GrÃ cia - M Cinto Verdaguer - mar"
+				"TOOLTIP" : "Carril bici unidireccional av Diagonal pg Gràcia - M Cinto Verdaguer - mar"
 			}
 		},
 		{
@@ -7698,7 +7698,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792131",
-				"TOOLTIP" : "Carril bici unidireccional Jota, unidireccional en calÃ§ada, sentit Meridiana "
+				"TOOLTIP" : "Carril bici unidireccional Jota, unidireccional en calçada, sentit Meridiana "
 			}
 		},
 		{
@@ -7714,7 +7714,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792115",
-				"TOOLTIP" : "Carril bici unidireccional Meridiana Pujades - Glories - BesÃ³s"
+				"TOOLTIP" : "Carril bici unidireccional Meridiana Pujades - Glories - Besós"
 			}
 		},
 		{
@@ -7748,7 +7748,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792087",
-				"TOOLTIP" : "Carril bici bidireccional PlaÃ§a Joan PeriÃ³"
+				"TOOLTIP" : "Carril bici bidireccional Plaça Joan Perió"
 			}
 		},
 		{
@@ -7780,7 +7780,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792089",
-				"TOOLTIP" : "Carril bici bidireccional GonzÃ¡lez Tablas"
+				"TOOLTIP" : "Carril bici bidireccional González Tablas"
 			}
 		},
 		{
@@ -7812,7 +7812,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792091",
-				"TOOLTIP" : "Carril bici bidireccional Avinguda del ParalÂ·lel"
+				"TOOLTIP" : "Carril bici bidireccional Avinguda del Paral·lel"
 			}
 		},
 		{
@@ -7835,7 +7835,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792092",
-				"TOOLTIP" : "Carril bici bidireccional Passeig Joan de BorbÃ³"
+				"TOOLTIP" : "Carril bici bidireccional Passeig Joan de Borbó"
 			}
 		},
 		{
@@ -7852,7 +7852,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792093",
-				"TOOLTIP" : "Carril bici bidireccional Gaspar CasadÃ³"
+				"TOOLTIP" : "Carril bici bidireccional Gaspar Casadó"
 			}
 		},
 		{
@@ -7892,7 +7892,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792095",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ NumÃ ncia - Tarragona"
+				"TOOLTIP" : "Carril bici bidireccional Connexió Numància - Tarragona"
 			}
 		},
 		{
@@ -7912,7 +7912,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792096",
-				"TOOLTIP" : "Carril bici bidireccional ConcepciÃ³n Arenal (entre c. de Felip II i Av. Meridiana)"
+				"TOOLTIP" : "Carril bici bidireccional Concepción Arenal (entre c. de Felip II i Av. Meridiana)"
 			}
 		},
 		{
@@ -7977,7 +7977,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792078",
-				"TOOLTIP" : "Carril bici bidireccional ProvenÃ§a 2"
+				"TOOLTIP" : "Carril bici bidireccional Provença 2"
 			}
 		},
 		{
@@ -8005,7 +8005,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792079",
-				"TOOLTIP" : "Carril bici bidireccional ProvenÃ§a 2"
+				"TOOLTIP" : "Carril bici bidireccional Provença 2"
 			}
 		},
 		{
@@ -8021,7 +8021,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792080",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ Cartagena - ProvenÃ§a"
+				"TOOLTIP" : "Carril bici bidireccional Connexió Cartagena - Provença"
 			}
 		},
 		{
@@ -8037,7 +8037,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792081",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ Moll Fusta"
+				"TOOLTIP" : "Carril bici bidireccional Connexió Moll Fusta"
 			}
 		},
 		{
@@ -8108,7 +8108,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792083",
-				"TOOLTIP" : "Carril bici bidireccional Pg. de CircumvalÂ·laciÃ³"
+				"TOOLTIP" : "Carril bici bidireccional Pg. de Circumval·lació"
 			}
 		},
 		{
@@ -8194,7 +8194,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792086",
-				"TOOLTIP" : "Carril bici bidireccional Carrer nÃºmero 1"
+				"TOOLTIP" : "Carril bici bidireccional Carrer número 1"
 			}
 		},
 		{
@@ -8291,7 +8291,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792067",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ carrer de la Formiga"
+				"TOOLTIP" : "Carril bici bidireccional Connexió carrer de la Formiga"
 			}
 		},
 		{
@@ -8379,7 +8379,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792071",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ ronda GuinardÃ³ - Cartagena"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç ronda Guinardó - Cartagena"
 			}
 		},
 		{
@@ -8395,7 +8395,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792072",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ Mejia Lequeirica - Dolors  Masferrer"
+				"TOOLTIP" : "Carril bici bidireccional Connexió Mejia Lequeirica - Dolors  Masferrer"
 			}
 		},
 		{
@@ -8412,7 +8412,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792073",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ av Vilanova - crta Ribes"
+				"TOOLTIP" : "Carril bici bidireccional Connexió av Vilanova - crta Ribes"
 			}
 		},
 		{
@@ -8556,7 +8556,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792059",
-				"TOOLTIP" : "Carril bici bidireccional GavÃ "
+				"TOOLTIP" : "Carril bici bidireccional Gavà"
 			}
 		},
 		{
@@ -8629,7 +8629,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792061",
-				"TOOLTIP" : "Carril bici bidireccional Av Roma (Urgell - ValÃ¨ncia)"
+				"TOOLTIP" : "Carril bici bidireccional Av Roma (Urgell - València)"
 			}
 		},
 		{
@@ -8681,7 +8681,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792063",
-				"TOOLTIP" : "Carril bici bidireccional Bidireccional ConnexiÃ³ Joan XXIII"
+				"TOOLTIP" : "Carril bici bidireccional Bidireccional Connexió Joan XXIII"
 			}
 		},
 		{
@@ -8783,7 +8783,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792045",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ Can DragÃ³ - Fabra i Puig"
+				"TOOLTIP" : "Carril bici bidireccional Connexió Can Dragó - Fabra i Puig"
 			}
 		},
 		{
@@ -8800,7 +8800,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792046",
-				"TOOLTIP" : "Carril bici bidireccional InterconnexiÃ³  Marina - GV Corts Catalanes 1"
+				"TOOLTIP" : "Carril bici bidireccional Interconnexió  Marina - GV Corts Catalanes 1"
 			}
 		},
 		{
@@ -8816,7 +8816,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792047",
-				"TOOLTIP" : "Carril bici bidireccional InterconnexiÃ³  Marina - GV Corts Catalanes 2"
+				"TOOLTIP" : "Carril bici bidireccional Interconnexió  Marina - GV Corts Catalanes 2"
 			}
 		},
 		{
@@ -8836,7 +8836,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792048",
-				"TOOLTIP" : "Carril bici bidireccional pg Vall d'HebrÃ³n"
+				"TOOLTIP" : "Carril bici bidireccional pg Vall d'Hebrón"
 			}
 		},
 		{
@@ -8861,7 +8861,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792049",
-				"TOOLTIP" : "Carril bici bidireccional PlaÃ§a de la Clota"
+				"TOOLTIP" : "Carril bici bidireccional Plaça de la Clota"
 			}
 		},
 		{
@@ -8886,7 +8886,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792050",
-				"TOOLTIP" : "Carril bici bidireccional Carrer de ProvenÃ§a - tram av Diagonal -Urgell"
+				"TOOLTIP" : "Carril bici bidireccional Carrer de Provença - tram av Diagonal -Urgell"
 			}
 		},
 		{
@@ -8926,7 +8926,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792052",
-				"TOOLTIP" : "Carril bici bidireccional Carrer LlanÃ§Ã "
+				"TOOLTIP" : "Carril bici bidireccional Carrer Llançà"
 			}
 		},
 		{
@@ -8959,7 +8959,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792054",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ ProvenÃ§a - Urgell"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç Provença - Urgell"
 			}
 		},
 		{
@@ -8975,7 +8975,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792055",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ RosellÃ³ - Urgell"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç Roselló - Urgell"
 			}
 		},
 		{
@@ -9002,7 +9002,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792056",
-				"TOOLTIP" : "Carril bici bidireccional PlaÃ§a CerdÃ  - banda muntanya"
+				"TOOLTIP" : "Carril bici bidireccional Plaça Cerdà - banda muntanya"
 			}
 		},
 		{
@@ -9139,7 +9139,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792038",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ Rio de Janeiro - pg Santa Coloma"
+				"TOOLTIP" : "Carril bici bidireccional Connexió Rio de Janeiro - pg Santa Coloma"
 			}
 		},
 		{
@@ -9228,7 +9228,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792041",
-				"TOOLTIP" : "Carril bici bidireccional av parc logÃ­stic"
+				"TOOLTIP" : "Carril bici bidireccional av parc logístic"
 			}
 		},
 		{
@@ -9262,7 +9262,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792042",
-				"TOOLTIP" : "Carril bici bidireccional Manuel AzaÃ±a - Eix Torre Melina"
+				"TOOLTIP" : "Carril bici bidireccional Manuel Azaña - Eix Torre Melina"
 			}
 		},
 		{
@@ -9298,7 +9298,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792023",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ Valldaura - Rio Janeiro"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç Valldaura - Rio Janeiro"
 			}
 		},
 		{
@@ -9331,7 +9331,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792024",
-				"TOOLTIP" : "Carril bici bidireccional Bidireccional Bori i FontestÃ "
+				"TOOLTIP" : "Carril bici bidireccional Bidireccional Bori i Fontestà"
 			}
 		},
 		{
@@ -9347,7 +9347,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792025",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ Manso - Urgell"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç Manso - Urgell"
 			}
 		},
 		{
@@ -9379,7 +9379,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792027",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ Navas - Pare Claret"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç Navas - Pare Claret"
 			}
 		},
 		{
@@ -9395,7 +9395,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792028",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ Navas - Murcia"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç Navas - Murcia"
 			}
 		},
 		{
@@ -9439,7 +9439,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792030",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ ProvenÃ§a - Tarragona - NumÃ ncia"
+				"TOOLTIP" : "Carril bici bidireccional Connexió Provença - Tarragona - Numància"
 			}
 		},
 		{
@@ -9567,7 +9567,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792011",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ Calabria - Paris"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç Calabria - Paris"
 			}
 		},
 		{
@@ -9652,7 +9652,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792015",
-				"TOOLTIP" : "Carril bici bidireccional Carrer CamÃ¨lies"
+				"TOOLTIP" : "Carril bici bidireccional Carrer Camèlies"
 			}
 		},
 		{
@@ -9714,7 +9714,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792018",
-				"TOOLTIP" : "Carril bici bidireccional Gran CapitÃ "
+				"TOOLTIP" : "Carril bici bidireccional Gran Capità"
 			}
 		},
 		{
@@ -9765,7 +9765,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792019",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ Esplugues - bicivia 7"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç Esplugues - bicivia 7"
 			}
 		},
 		{
@@ -9835,7 +9835,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792000",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ pg Zona Franca - carrer A "
+				"TOOLTIP" : "Carril bici bidireccional Connexió pg Zona Franca - carrer A "
 			}
 		},
 		{
@@ -9876,7 +9876,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792002",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ EstaciÃ³ del Nord"
+				"TOOLTIP" : "Carril bici bidireccional Connexió Estació del Nord"
 			}
 		},
 		{
@@ -10017,7 +10017,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4792008",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ pl Drassanes - Moll de Barcelona"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç pl Drassanes - Moll de Barcelona"
 			}
 		},
 		{
@@ -10127,7 +10127,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791991",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ bidireccinal Pedralbes"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç bidireccinal Pedralbes"
 			}
 		},
 		{
@@ -10192,7 +10192,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791993",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ Consell de Cent - Cartagena"
+				"TOOLTIP" : "Carril bici bidireccional Connexió Consell de Cent - Cartagena"
 			}
 		},
 		{
@@ -10212,7 +10212,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791994",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ Pujades - Marina - banda mar"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç Pujades - Marina - banda mar"
 			}
 		},
 		{
@@ -10255,7 +10255,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791995",
-				"TOOLTIP" : "Carril bici bidireccional Bidireccional Gregorio MaraÃ±on "
+				"TOOLTIP" : "Carril bici bidireccional Bidireccional Gregorio Marañon "
 			}
 		},
 		{
@@ -10284,7 +10284,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791996",
-				"TOOLTIP" : "Carril bici bidireccional Passeig de Pujades - carrer de ComerÃ§"
+				"TOOLTIP" : "Carril bici bidireccional Passeig de Pujades - carrer de Comerç"
 			}
 		},
 		{
@@ -10300,7 +10300,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791997",
-				"TOOLTIP" : "Carril bici bidireccional AccÃ©s al parc de la Ciutadella "
+				"TOOLTIP" : "Carril bici bidireccional Accés al parc de la Ciutadella "
 			}
 		},
 		{
@@ -10316,7 +10316,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791998",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ pg Pujades - Whellington"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç pg Pujades - Whellington"
 			}
 		},
 		{
@@ -10333,7 +10333,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791999",
-				"TOOLTIP" : "Carril bici bidireccional enllaÃ§ av Meridiana - Marina"
+				"TOOLTIP" : "Carril bici bidireccional enllaç av Meridiana - Marina"
 			}
 		},
 		{
@@ -10406,7 +10406,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791978",
-				"TOOLTIP" : "Carril bici bidireccional Eix Josep Pla - CantÃ bria"
+				"TOOLTIP" : "Carril bici bidireccional Eix Josep Pla - Cantàbria"
 			}
 		},
 		{
@@ -10458,7 +10458,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791980",
-				"TOOLTIP" : "Carril bici bidireccional Av ParalÂ·lel"
+				"TOOLTIP" : "Carril bici bidireccional Av Paral·lel"
 			}
 		},
 		{
@@ -10500,7 +10500,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791982",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ av Tarradellas amb MarquÃ©s Sentmenat "
+				"TOOLTIP" : "Carril bici bidireccional Connexió av Tarradellas amb Marqués Sentmenat "
 			}
 		},
 		{
@@ -10518,7 +10518,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791983",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ bidireccional Marina - ProvenÃ§a - av GaudÃ­"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç bidireccional Marina - Provença - av Gaudí"
 			}
 		},
 		{
@@ -11117,7 +11117,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791985",
-				"TOOLTIP" : "Carril bici bidireccional Rotonda bidireccional Ciutat d'AssumpciÃ³ - Sant AdriÃ "
+				"TOOLTIP" : "Carril bici bidireccional Rotonda bidireccional Ciutat d'Assumpció - Sant Adrià"
 			}
 		},
 		{
@@ -11142,7 +11142,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791986",
-				"TOOLTIP" : "Carril bici bidireccional Bidireccional carrer de Sant AdriÃ "
+				"TOOLTIP" : "Carril bici bidireccional Bidireccional carrer de Sant Adrià"
 			}
 		},
 		{
@@ -11164,7 +11164,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791987",
-				"TOOLTIP" : "Carril bici bidireccional Bidireccional Ramon TurrÃ³"
+				"TOOLTIP" : "Carril bici bidireccional Bidireccional Ramon Turró"
 			}
 		},
 		{
@@ -11196,7 +11196,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791967",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ Mir i Girabet - Gran Via Corts Catalanes - carretera de la Bordet"
+				"TOOLTIP" : "Carril bici bidireccional Connexió Mir i Girabet - Gran Via Corts Catalanes - carretera de la Bordet"
 			}
 		},
 		{
@@ -11231,7 +11231,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791968",
-				"TOOLTIP" : "Carril bici bidireccional PlaÃ§a CerdÃ "
+				"TOOLTIP" : "Carril bici bidireccional Plaça Cerdà"
 			}
 		},
 		{
@@ -11272,7 +11272,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791970",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ bicivia 7"
+				"TOOLTIP" : "Carril bici bidireccional Connexió bicivia 7"
 			}
 		},
 		{
@@ -11296,7 +11296,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791971",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ Diagonal - Marina - AragÃ³"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç Diagonal - Marina - Aragó"
 			}
 		},
 		{
@@ -11350,7 +11350,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791973",
-				"TOOLTIP" : "Carril bici bidireccional Carrer del sÃ­ndic Rahola"
+				"TOOLTIP" : "Carril bici bidireccional Carrer del síndic Rahola"
 			}
 		},
 		{
@@ -11556,7 +11556,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791958",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ ParÃ­s - Diagonal"
+				"TOOLTIP" : "Carril bici bidireccional Connexió París - Diagonal"
 			}
 		},
 		{
@@ -11572,7 +11572,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791959",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ Diagonal - Londres"
+				"TOOLTIP" : "Carril bici bidireccional Connexió Diagonal - Londres"
 			}
 		},
 		{
@@ -11588,7 +11588,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791960",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ av Tarradellas"
+				"TOOLTIP" : "Carril bici bidireccional Connexió av Tarradellas"
 			}
 		},
 		{
@@ -11604,7 +11604,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791961",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ EntenÃ§a - marqueÃ©s de Setmenant"
+				"TOOLTIP" : "Carril bici bidireccional Connexió Entença - marqueés de Setmenant"
 			}
 		},
 		{
@@ -11621,7 +11621,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791962",
-				"TOOLTIP" : "Carril bici bidireccional ConnexiÃ³ EntenÃ§a - Paris"
+				"TOOLTIP" : "Carril bici bidireccional Connexió Entença - Paris"
 			}
 		},
 		{
@@ -11822,7 +11822,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791949",
-				"TOOLTIP" : "Carril bici bidireccional PlaÃ§a de Francesc MaciÃ "
+				"TOOLTIP" : "Carril bici bidireccional Plaça de Francesc Macià"
 			}
 		},
 		{
@@ -11842,7 +11842,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791950",
-				"TOOLTIP" : "Carril bici bidireccional Pg. Sant Joan - Pg. de LluÃ­s Companys"
+				"TOOLTIP" : "Carril bici bidireccional Pg. Sant Joan - Pg. de Lluís Companys"
 			}
 		},
 		{
@@ -11860,7 +11860,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791951",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ pg Sant Coloma - av Meridiana"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç pg Sant Coloma - av Meridiana"
 			}
 		},
 		{
@@ -11877,7 +11877,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791952",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ carrer A - Carrer 3"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç carrer A - Carrer 3"
 			}
 		},
 		{
@@ -12001,7 +12001,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791945",
-				"TOOLTIP" : "Carril bici bidireccional Sancho de Ãvila"
+				"TOOLTIP" : "Carril bici bidireccional Sancho de Ávila"
 			}
 		},
 		{
@@ -12155,7 +12155,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791931",
-				"TOOLTIP" : "Carril bici bidireccional Carrer de Sant AdriÃ  - Bidireccional en calÃ§ada"
+				"TOOLTIP" : "Carril bici bidireccional Carrer de Sant Adrià - Bidireccional en calçada"
 			}
 		},
 		{
@@ -12180,7 +12180,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791932",
-				"TOOLTIP" : "Carril bici bidireccional Av Diagonal. Bidireccional en vorera des de pla Francesc MaciÃ  <-> Pedralb"
+				"TOOLTIP" : "Carril bici bidireccional Av Diagonal. Bidireccional en vorera des de pla Francesc Macià <-> Pedralb"
 			}
 		},
 		{
@@ -12281,7 +12281,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791937",
-				"TOOLTIP" : "Carril bici bidireccional Ciutat d'AsunciÃ³n"
+				"TOOLTIP" : "Carril bici bidireccional Ciutat d'Asunción"
 			}
 		},
 		{
@@ -12336,7 +12336,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791940",
-				"TOOLTIP" : "Carril bici bidireccional CalÃ bria"
+				"TOOLTIP" : "Carril bici bidireccional Calàbria"
 			}
 		},
 		{
@@ -12425,7 +12425,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791923",
-				"TOOLTIP" : "Carril bici bidireccional Bidireccional en calÃ§ada Carrer Joan GÃ¼ell - Tram Les Corts"
+				"TOOLTIP" : "Carril bici bidireccional Bidireccional en calçada Carrer Joan Güell - Tram Les Corts"
 			}
 		},
 		{
@@ -12445,7 +12445,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791924",
-				"TOOLTIP" : "Carril bici bidireccional Carril bici carrer MÃºrcia. Bidireccional en calÃ§ada"
+				"TOOLTIP" : "Carril bici bidireccional Carril bici carrer Múrcia. Bidireccional en calçada"
 			}
 		},
 		{
@@ -12518,7 +12518,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791926",
-				"TOOLTIP" : "Carril bici bidireccional Eix MarquÃ©s de Sentmenat - Can Bruixa"
+				"TOOLTIP" : "Carril bici bidireccional Eix Marqués de Sentmenat - Can Bruixa"
 			}
 		},
 		{
@@ -12534,7 +12534,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791927",
-				"TOOLTIP" : "Carril bici bidireccional Pas av Tarradellas - EntenÃ§a"
+				"TOOLTIP" : "Carril bici bidireccional Pas av Tarradellas - Entença"
 			}
 		},
 		{
@@ -12550,7 +12550,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791928",
-				"TOOLTIP" : "Carril bici bidireccional Pas entenÃ§a"
+				"TOOLTIP" : "Carril bici bidireccional Pas entença"
 			}
 		},
 		{
@@ -12580,7 +12580,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791929",
-				"TOOLTIP" : "Carril bici bidireccional Joan GÃ¼ell - tram de Sants - bidireccional en calÃ§ada"
+				"TOOLTIP" : "Carril bici bidireccional Joan Güell - tram de Sants - bidireccional en calçada"
 			}
 		},
 		{
@@ -13709,7 +13709,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791916",
-				"TOOLTIP" : "Carril bici bidireccional Rotonda plaÃ§a Boticelli"
+				"TOOLTIP" : "Carril bici bidireccional Rotonda plaça Boticelli"
 			}
 		},
 		{
@@ -13804,7 +13804,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791920",
-				"TOOLTIP" : "Carril bici bidireccional Ramon AlbÃ³ (Ronda del Mig)"
+				"TOOLTIP" : "Carril bici bidireccional Ramon Albó (Ronda del Mig)"
 			}
 		},
 		{
@@ -13827,7 +13827,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791921",
-				"TOOLTIP" : "Carril bici bidireccional Tram bidireccional carrer de Castillejos . EnllaÃ§ carril bici Ribes i Casp"
+				"TOOLTIP" : "Carril bici bidireccional Tram bidireccional carrer de Castillejos . Enllaç carril bici Ribes i Casp"
 			}
 		},
 		{
@@ -13932,7 +13932,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791904",
-				"TOOLTIP" : "Carril bici bidireccional Casp - GlÃ²ries"
+				"TOOLTIP" : "Carril bici bidireccional Casp - Glòries"
 			}
 		},
 		{
@@ -13948,7 +13948,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791905",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§a Pujades - pg lluÃ­s Companys"
+				"TOOLTIP" : "Carril bici bidireccional Enllaça Pujades - pg lluís Companys"
 			}
 		},
 		{
@@ -14035,7 +14035,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791909",
-				"TOOLTIP" : "Carril bici bidireccional ProvenÃ§a 1"
+				"TOOLTIP" : "Carril bici bidireccional Provença 1"
 			}
 		},
 		{
@@ -14057,7 +14057,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791910",
-				"TOOLTIP" : "Carril bici bidireccional Carrer de CalÃ bria"
+				"TOOLTIP" : "Carril bici bidireccional Carrer de Calàbria"
 			}
 		},
 		{
@@ -14074,7 +14074,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791911",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ CalÃ bria - Londres - av Tarradellas"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç Calàbria - Londres - av Tarradellas"
 			}
 		},
 		{
@@ -14113,7 +14113,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791892",
-				"TOOLTIP" : "Carril bici bidireccional plaÃ§a de les Drassanes"
+				"TOOLTIP" : "Carril bici bidireccional plaça de les Drassanes"
 			}
 		},
 		{
@@ -14217,7 +14217,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791895",
-				"TOOLTIP" : "Carril bici bidireccional NumÃ ncia"
+				"TOOLTIP" : "Carril bici bidireccional Numància"
 			}
 		},
 		{
@@ -14292,7 +14292,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791898",
-				"TOOLTIP" : "Carril bici bidireccional PalamÃ³s"
+				"TOOLTIP" : "Carril bici bidireccional Palamós"
 			}
 		},
 		{
@@ -14357,7 +14357,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791882",
-				"TOOLTIP" : "Carril bici bidireccional Av BorbÃ³"
+				"TOOLTIP" : "Carril bici bidireccional Av Borbó"
 			}
 		},
 		{
@@ -14441,7 +14441,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791886",
-				"TOOLTIP" : "Carril bici bidireccional Via JÃºlia"
+				"TOOLTIP" : "Carril bici bidireccional Via Júlia"
 			}
 		},
 		{
@@ -14457,7 +14457,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791887",
-				"TOOLTIP" : "Carril bici bidireccional EnllaÃ§ Tarragona - Josep Tarradellas"
+				"TOOLTIP" : "Carril bici bidireccional Enllaç Tarragona - Josep Tarradellas"
 			}
 		},
 		{
@@ -14476,7 +14476,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791888",
-				"TOOLTIP" : "Carril bici bidireccional Ramon TurrÃ³"
+				"TOOLTIP" : "Carril bici bidireccional Ramon Turró"
 			}
 		},
 		{
@@ -14574,7 +14574,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791891",
-				"TOOLTIP" : "Carril bici bidireccional Travessera de GrÃ cia (tram Cartagena- Escorial)"
+				"TOOLTIP" : "Carril bici bidireccional Travessera de Gràcia (tram Cartagena- Escorial)"
 			}
 		},
 		{
@@ -14593,7 +14593,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791872",
-				"TOOLTIP" : "Carril bici bidireccional VergÃ³s"
+				"TOOLTIP" : "Carril bici bidireccional Vergós"
 			}
 		},
 		{
@@ -14625,7 +14625,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791873",
-				"TOOLTIP" : "Carril bici bidireccional DiputaciÃ³"
+				"TOOLTIP" : "Carril bici bidireccional Diputació"
 			}
 		},
 		{
@@ -14642,7 +14642,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791874",
-				"TOOLTIP" : "Carril bici bidireccional Pg. de Santa EulÃ lia"
+				"TOOLTIP" : "Carril bici bidireccional Pg. de Santa Eulàlia"
 			}
 		},
 		{
@@ -14777,7 +14777,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791879",
-				"TOOLTIP" : "Carril bici bidireccional Bidireccional Gelabert - TaquÃ­graf Serra - Nicaragua"
+				"TOOLTIP" : "Carril bici bidireccional Bidireccional Gelabert - Taquígraf Serra - Nicaragua"
 			}
 		},
 		{
@@ -14808,7 +14808,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791880",
-				"TOOLTIP" : "Carril bici bidireccional Carril bidireccional carrer NumÃ ncia"
+				"TOOLTIP" : "Carril bici bidireccional Carril bidireccional carrer Numància"
 			}
 		},
 		{
@@ -14859,7 +14859,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791861",
-				"TOOLTIP" : "Carril bici bidireccional Ramon TurrÃ³"
+				"TOOLTIP" : "Carril bici bidireccional Ramon Turró"
 			}
 		},
 		{
@@ -14900,7 +14900,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791863",
-				"TOOLTIP" : "Carril bici bidireccional Sancho d'Ãvila"
+				"TOOLTIP" : "Carril bici bidireccional Sancho d'Ávila"
 			}
 		},
 		{
@@ -15045,7 +15045,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791868",
-				"TOOLTIP" : "Carril bici bidireccional VilamarÃ­"
+				"TOOLTIP" : "Carril bici bidireccional Vilamarí"
 			}
 		},
 		{
@@ -15113,7 +15113,7 @@
 				"CODI_CAPA" : "K023",
 				"CODI_SUBCAPA" : "K06",
 				"ID" : "GL4791871",
-				"TOOLTIP" : "Carril bici bidireccional SicÃ­lia"
+				"TOOLTIP" : "Carril bici bidireccional Sicília"
 			}
 		}
 	]

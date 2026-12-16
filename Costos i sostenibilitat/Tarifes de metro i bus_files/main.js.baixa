@@ -1,0 +1,1 @@
+AUI().ready(function(){$(".sign-in-form  #_58_login").removeAttr("disabled"),$(".sign-in-form  #_58_password").removeAttr("disabled"),$(".sign-in-form  .btn-primary").removeAttr("disabled")}),Liferay.Portlet.ready(function(r,e){}),Liferay.on("allPortletsReady",function(){});
