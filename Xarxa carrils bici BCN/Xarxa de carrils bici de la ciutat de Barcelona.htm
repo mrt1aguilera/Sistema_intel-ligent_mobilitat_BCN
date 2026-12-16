@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<!--[if IE 7]> <html lang="ca" class="ie ie7"> <![endif]-->
+<!--[if IE 8]> <html lang="ca" class="ie ie8"> <![endif]-->
+<!--[if IE 9]> <html lang="ca" class="ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html lang="ca"> <!--<![endif]-->
+  <head>
+    <!--[if lte ie 8]><script type="text/javascript" src="/data/fanstatic/vendor/:version:2022-01-27T09:22:25.86/html5.min.js"></script><![endif]-->
+<link rel="stylesheet" type="text/css" href="/data/fanstatic/vendor/:version:2022-01-27T09:22:25.86/select2/select2.css" />
+<link rel="stylesheet" type="text/css" href="/data/fanstatic/css/:version:2022-01-27T09:22:25.80/main.min.css" />
+<link rel="stylesheet" type="text/css" href="/data/fanstatic/vendor/:version:2022-01-27T09:22:25.86/font-awesome/css/font-awesome.min.css" />
+<!--[if ie 7]><link rel="stylesheet" type="text/css" href="/data/fanstatic/vendor/:version:2022-01-27T09:22:25.86/font-awesome/css/font-awesome-ie7.min.css" /><![endif]-->
+<link rel="stylesheet" type="text/css" href="/data/fanstatic/ckanext-geoview/:version:2021-11-25T16:05:46/css/geo-resource-styles.css" />
+<link rel="stylesheet" type="text/css" href="/data/fanstatic/odatabcn/:version:2026-02-04T10:58:13.30/odatabcn.css" />
+
+    <meta charset="utf-8" />
+      <meta name="generator" content="ckan 2.6.9" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrils Bici de la ciutat de Barcelona - CARRIL_BICI.geojson - Open Data Barcelona</title>
+
+    
+    <link rel="shortcut icon" href="https://www.barcelona.cat/favicon.ico" />
+    
+    
+  
+      
+    
+
+  
+  
+  <script type="text/javascript" src="https://w9.barcelona.cat/assets/core/javascripts/core.js"></script>
+  
+  <meta name="theme-color" content="#1e529e" />
+
+
+    
+
+
+    
+      
+      
+    
+  
+  <meta property="og:title" content="Carrils Bici de la ciutat de Barcelona - CARRIL_BICI.geojson - Open Data Barcelona">
+  <meta property="og:description" content="Xarxa de carrils per a bicicletes de la ciutat de Barcelona">
+
+    
+  </head>
+
+  
+  <body data-site-root="https://opendata-ajuntament.barcelona.cat/data/" data-locale-root="https://opendata-ajuntament.barcelona.cat/data/ca/" >
+
+    
+    <div class="hide"><a href="#content">Saltar al contingut</a></div>
+  
+
+  
+    
+
+
+<div id="wrapper">
+
+
+<!-- NIRON_opendata_2026-01-14T12:43:07Z  -->
+<header id="brand" alias="opendata" brand="opendata_2026-01-14T12:43:07Z" class="v2025 bcnbrand-legacy lang-ca" data-plausible="bcn0257" data-matomo="LYVTvL8u" data-avisos="auto" data-web-cerca="https%3A%2F%2Fopendata-ajuntament.barcelona.cat%2F" data-web-nom="Open Data BCN" data-cercador="true">
+    <div id="ajuntament-avisos-header"/>
+    <div class="bcnbrand-navs-container container">
+        <!-- Logo -->
+        <div class="bcnbrand-logo-main">
+            <a class="plausible-event-name=barra-logo" target="_blank" href="https://www.barcelona.cat/ca/" data-ga="L'Ajuntament">
+                <img src="https://www.barcelona.cat/assets/images/brand/banner/2025/logo-ajbcn.svg" alt="Logo Ajuntament de Barcelona">
+      </a>
+            </div>
+            <div class="bcnbrand-navs-wrapper">
+                <!-- Idiomas -->
+                <nav class="bcnbrand-lang lang" id="bcnbrand-lang-nav" aria-label="Selecciona idioma">
+                    <div class="bcnbrand-dropdown bcnbrand-lang-dropdown" id="bcnbrand-lang-dropdown">
+                        <button id="bcnbrand-lang-toggle" class="bcnbrand-dropdown-toggle bcnbrand-nav-link plausible-event-name=barra-idioma-desplegar" aria-expanded="false" aria-controls="bcnbrand-language-dropdown-list" aria-label="Català (Canviar idioma)">
+                            <span class="bcnbrand-icon icobcn-mon2-l-light" aria-hidden="true"></span>
+                            Català
+                            <span class="bcnbrand-icon icobcn-fletxa-baix3" aria-hidden="true"></span>
+                            <span class="custom-tooltip">Selecciona un idioma</span>
+                        </button>
+                        <div class="bcnbrand-dropdown-menu bcnbrand-list" id="bcnbrand-language-dropdown-list" aria-label="Selecciona idioma">
+                            <h2 class="header-menu-bcnbrand-lang" tabindex="-1">Selecciona idioma</h2>
+                            <ul>
+                                <li>
+                                    <a href="/data/ca/dataset/carril-bici/resource/4608cf0c-2f11-4a25-891f-c5afc3af82c5" aria-current="true" class="active" lang="ca" data-ga="CA">Català</a>
+                                </li>
+                                <li>
+                                    <a href="/data/es/dataset/carril-bici/resource/4608cf0c-2f11-4a25-891f-c5afc3af82c5" lang="es" data-ga="ES">Castellano</a>
+                                </li>
+                                <li>
+                                    <a href="/data/en/dataset/carril-bici/resource/4608cf0c-2f11-4a25-891f-c5afc3af82c5" lang="en" data-ga="EN">English</a>
+                                </li>
+                            </ul>
+                            <!--<h2 class="header-menu-bcnbrand-lang-extended" tabindex="-1">Contingut específic en altres idiomes:</h2>
+            <ul class="bcnbrand-language-extended">
+              <li>
+                <a href="https://www.ciutatrefugi.barcelona/es/bienvenido-barcelona" class="plausible-event-name=barra-idioma-refugiat-ES" title="Si eres un refugiado" lang="es">Si eres un refugiado</a>
+              </li>
+              <li>
+                <a href="https://www.ciutatrefugi.barcelona/en/welcome-barcelona" class="plausible-event-name=barra-idioma-refugiat-EN" title="If you are a refugee" lang="en">If you are a refugee</a>
+              </li>
+              <li>
+                <a href="https://www.ciutatrefugi.barcelona/fr/bienvenue-barcelone" class="plausible-event-name=barra-idioma-refugiat-FR" title="Si vous êtes réfugié(e)" lang="fr">Si vous êtes réfugié(e)</a>
+              </li>
+              <li>
+                <a href="https://www.ciutatrefugi.barcelona/ar/hl-bk-fy-brshlwn" class="plausible-event-name=barra-idioma-refugiat-AR" title="إذا كنت لاجئا " lang="ar">إذا كنت لاجئا </a>
+              </li>
+              <li>
+                <a href="https://www.ciutatrefugi.barcelona/ru/dobro-pozhalovat-v-barselonu" class="plausible-event-name=barra-idioma-refugiat-RU" title="если вы являетесь беженцем" lang="ru">если вы являетесь беженцем</a>
+              </li>
+              <li>
+                <a href="https://www.ciutatrefugi.barcelona/ur/brslwn-myn-khwsh-amdyd" class="plausible-event-name=barra-idioma-refugiat-UR" title="اگر آپ مہاجر ہیں " lang="ur">اگر آپ مہاجر ہیں </a>
+              </li>
+              <li>
+                <a href="https://www.ciutatrefugi.barcelona/uk/vitayemo-v-barseloni" class="plausible-event-name=barra-idioma-refugiat-UK" title="Якщо ви біженець" lang="uk">Якщо ви біженець</a>
+              </li>
+            </ul>-->
+                        </div>
+                    </div>
+                </nav>
+                <!-- Buscador -->
+                <nav class="bcnbrand-navbar-search" aria-label="Cerca en el web">
+                    <div class="bcnbrand-dropdown" id="bcnbrand-search-dropdown">
+                        <button id="bcnbrand-search-toggle" class="bcnbrand-dropdown-toggle bcnbrand-nav-link plausible-event-name=barra-cerca-desplegar" aria-expanded="false" aria-controls="bcnbrand-search-menu" aria-describedby="tooltip-search">
+                            <span class="bcnbrand-icon icobcn-lupa-l" aria-hidden="true"/>
+                            <span id="tooltip-search" role="tooltip" class="custom-tooltip">Cerca en el web</span>
+                        </button>
+                        <div class="bcnbrand-dropdown-menu" id="bcnbrand-search-menu">
+                            <form action="https://cercador.barcelona.cat/ca" method="get">
+                                <div class="bcnbrand-search-wrapper">
+                                    <label for="bcnbrand-search-input" class="bcnbrand-search-input-label">Cerca en el web</label>
+                                    <input id="bcnbrand-search-input" type="text" name="query"/>
+                                    <button type="button" id="bcnbrand-search-clear" hidden aria-label="Esborra el text">
+                                        <span class="bcnbrand-icon icobcn-creu-l" aria-hidden="true"/>
+                                    </button>
+                                    <button type="submit" aria-label="Cerca en el web" data-ga="Cerca en el web" class="plausible-event-name=barra-cerca">
+                                        <span class="bcnbrand-icon icobcn-lupa-l" aria-hidden="true"/>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </nav>
+                <!-- Atajos -->
+                <nav class="bcnbrand-navbar-shortcuts" aria-label="Altres webs municipals">
+                    <div class="bcnbrand-dropdown" id="bcnbrand-shortcuts-dropdown">
+                        <button id="bcnbrand-shortcuts-toggle" class="bcnbrand-dropdown-toggle bcnbrand-nav-link plausible-event-name=barra-drecera-desplegar" aria-expanded="false" aria-controls="bcnbrand-shortcuts-menu">
+                            <span class="bcnbrand-icon icobcn-grid" aria-hidden="true"/>
+                            <span class="custom-tooltip">Altres webs</span>
+                        </button>
+                        <div class="bcnbrand-dropdown-menu" id="bcnbrand-shortcuts-menu">
+                            <div class="bcnbrand-list">
+                                <h2>Altres webs de l'Ajuntament de Barcelona</h2>
+                                <div role="list">
+                                    <div class="bcnbrand-row">
+                                        <div role="listitem">
+                                            <a target="_blank" href="https://ajuntament.barcelona.cat/ca/" class="plausible-event-name=barra-drecera-ajuntament">
+                                                <img src="https://www.barcelona.cat/assets/images/brand/banner/2025/ico-ajuntament.svg" alt="">
+                                                    <span class="bcnbrand-link">L'Ajuntament</span>
+                                                </a>
+                                            </div>
+                                            <div role="listitem">
+                                                <a target="_blank" href="https://ajuntament.barcelona.cat/canals-comunicacio-ciutadana/" class="plausible-event-name=barra-drecera-Canals%20de%20comunicaci%C3%B3">
+                                                    <img src="https://www.barcelona.cat/assets/images/brand/banner/2025/ico-iris.svg" alt="">
+                                                        <span class="bcnbrand-link">Contacte</span>
+                                                    </a>
+                                                </div>
+                                                <div role="listitem">
+                                                    <a target="_blank" href="https://seuelectronica.ajuntament.barcelona.cat/oficinavirtual/ca/" class="plausible-event-name=barra-drecera-Tr%C3%A0mits">
+                                                        <img src="https://www.barcelona.cat/assets/images/brand/banner/2025/ico-tramits.svg" alt="">
+                                                            <span class="bcnbrand-link">Tràmits</span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                                <div class="bcnbrand-row">
+                                                    <div role="listitem">
+                                                        <a target="_blank" href="https://seuelectronica.ajuntament.barcelona.cat/processosselectius/ca" class="plausible-event-name=barra-drecera-Processos-selectius">
+                                                            <img src="https://www.barcelona.cat/assets/images/brand/banner/2025/ico-difusio.svg" alt="">
+                                                                <span class="bcnbrand-link">Treballa a l'Ajuntament</span>
+                                                            </a>
+                                                        </div>
+                                                        <div role="listitem">
+                                                            <a target="_blank" href="https://www.barcelona.cat/infobarcelona/ca/" class="plausible-event-name=barra-drecera-Info%20Barcelona">
+                                                                <img src="https://www.barcelona.cat/assets/images/brand/banner/2025/ico-premsa.svg" alt="">
+                                                                    <span class="bcnbrand-link">Noticies</span>
+                                                                </a>
+                                                            </div>
+                                                            <div role="listitem">
+                                                                <a target="_blank" href="https://guia.barcelona.cat/ca/" class="plausible-event-name=barra-drecera-Guia%20BCN">
+                                                                    <img src="https://www.barcelona.cat/assets/images/brand/banner/2025/ico-agenda.svg" alt="">
+                                                                        <span class="bcnbrand-link">Agenda</span>
+                                                                    </a>
+                                                                </div>
+                                                            </div>
+                                                            <div class="bcnbrand-row bcnbrand-row--center">
+                                                                <div role="listitem">
+                                                                    <a target="_blank" href="https://geoportal.barcelona.cat/planolbcn/ca/" class="plausible-event-name=barra-drecera-Pl%C3%A0nol%20BCN">
+                                                                        <img src="https://www.barcelona.cat/assets/images/brand/banner/2025/ico-planol.svg" alt="">
+                                                                            <span class="bcnbrand-link">Mapa</span>
+                                                                        </a>
+                                                                    </div>
+                                                                    <div role="listitem">
+                                                                        <a target="_blank" href="https://www.barcelona.cat/com-shi-va/ca/" class="plausible-event-name=barra-drecera-Com%20Com%20s%27hi%20va">
+                                                                            <img src="https://www.barcelona.cat/assets/images/brand/banner/2025/ico-comshiva.svg" alt="">
+                                                                                <span class="bcnbrand-link">Com s'hi va</span>
+                                                                            </a>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </nav>
+                                            </div>
+                                        </div>
+                                    </header>
+
+<div id="portal-title" class="bcnbrand-navs-container container">
+	<h1><a href="/ca/"><!--<span class="bcn-icon-dades-obertes" style="color:#000; font-size: 0.75em;"></span> Open Data <span>BCN</span>--><span>Open Data BCN</span></a></h1>
+	<p class="slogan">Servei de dades obertes de l&#39;Ajuntament de Barcelona</p>
+</div>
+
+<div class="clearfix"></div>
+<div id="nav-wrapper">
+<header class="navbar navbar-static-top masthead" id="navbar"  data-spy="affix" data-offset-top="60">
+	<div id="mobile-title">
+		<h1><a href="/ca/">Open Data <span>BCN</span></a></h1>
+	</div>
+  
+    
+  
+  <div class="container">
+    
+    <hgroup class="header-image pull-left">
+
+      
+          <a href="/" class="home-link">
+	        <span class="bcn-icon-casa hidden-xs"></span>
+			<span>Open Data Barcelona</span>
+          </a>
+          
+      
+
+    </hgroup>
+
+	<button class="navbar-toggle collapsed" type="button" data-target=".nav-collapse" data-toggle="collapse">
+       <span class="bcn-icon-tancar-medium"></span>
+    </button>
+    <div class="nav-collapse collapse" id="block-bcn-megamenu-bcn-megamenu-main-menu">
+
+      
+		
+		<div class="menu-overlay"></div>
+        <nav class="section navigation">
+          <ul class="nav nav-pills">
+			<li class="dropdown">
+				<a href="#" class="dropdown-toggle" data-toggle="dropdown"><span>Sobre aquest lloc <i class="arrow bcn-icon-baix-medium"></i></span></a>
+			  	<ul class="dropdown-menu" role="menu">
+					<li class="submenu-header">
+						<a data-toggle="dropdown" href="#"><i class="arrow bcn-icon-esquerra-medium"></i> Sobre aquest lloc</a>
+					</li>
+					<li class="first" aria-controls="main-menu-ul" aria-checked="false">
+						<a href="/ca/open-data-bcn"><span>Open Data BCN</span></a>
+					</li>
+					<li aria-controls="main-menu-ul" aria-checked="false">
+						<a href="/ca/caracteristiques-portal"><span>Característiques del portal</span></a>
+					</li>
+					<li aria-controls="main-menu-ul" aria-checked="false">
+						<a href="/ca/iniciatives-relacionades"><span>Iniciatives relacionades</span></a>
+					</li>
+					<li aria-controls="main-menu-ul" aria-checked="false">
+						<a href="/ca/faqs"><span>FAQs</span>
+						</a>
+					</li>
+				</ul>
+			</li>
+			<li class="active"><a href="/data/ca/dataset"><span>Catàleg de datasets</span></a></li>
+          	<!--<li class="dropdown">
+				<a href="#" class="dropdown-toggle" data-toggle="dropdown"><span>Actualitat <i class="arrow bcn-icon-baix-medium"></i></span></a>
+				<ul class="dropdown-menu" role="menu">
+					<li class="submenu-header">
+						<a data-toggle="dropdown" href="#"><i class="arrow bcn-icon-esquerra-medium"></i> Actualitat</a>
+					</li>
+					<li class="first" aria-controls="main-menu-ul" aria-checked="false">
+						<a href="/ca/novetats"><span>Novetats del portal</span></a>
+					</li>
+					<li aria-controls="main-menu-ul" aria-checked="false">
+						<a href="/ca/noticies"><span>Notícies</span></a>
+					</li>
+					<li aria-controls="main-menu-ul" aria-checked="false">
+						<a href="/ca/entrevistes"><span>Entrevistes</span></a>
+					</li>
+                    <li aria-controls="main-menu-ul" aria-checked="false">
+						<a href="/ca/histories-us"><span>Histories d&#39;ús</span></a>
+					</li>
+				</ul> 
+			</li>-->
+            <li class="dropdown">
+				<!--<a href="#" class="dropdown-toggle" data-toggle="dropdown"><span >Visualitzacions<br />i</br />aplicacions <i class="arrow bcn-icon-baix-medium"></i></span></a>
+                <ul class="dropdown-menu" role="menu">
+                    <li class="submenu-header">
+						<a data-toggle="dropdown" href="#"><i class="arrow bcn-icon-esquerra-medium"></i> Visualitzacions i aplicacions</a>
+					<li aria-controls="main-menu-ul" aria-checked="false" class="first">
+						<a href="/ca/visualitzacions-i-aplicacions"><span>Visualitzacions</span></a>
+						<ul class="depth-3">
+							<li>
+								<i class="arrow hidden-xs bcn-icon-dreta-medium"></i>
+								<a href="/ca/visualitzacions-per-temes">Visualitzacions per temes</a>
+							</li>
+						</ul>
+					</li>
+                    <li aria-controls="main-menu-ul" aria-checked="false">
+						<a href="/ca/aplicacions"><span>Aplicacions</span></a>
+					</li>
+                </ul> 
+			</li>-->
+			<li>
+				<a href="/ca/analytics"><span>Estadístiques</span></a>
+			</li>
+            </li>
+            <li>
+				<a href="/ca/desenvolupadors"><span>Desenvolupadors</span></a>
+			</li>
+            <li>
+				<a href="/ca/dades-alt-valor"><span>DADES D&#39;ALT VALOR</span></a>
+			</li>
+            <li>
+				<a href="/ca/ods-agenda2030"><span>AGENDA 2030-ODS</span></a>
+			</li>
+            <li class="dropdown">
+				<a href="#" class="dropdown-toggle" data-toggle="dropdown"><span >Projectes de Difusió <i class="arrow bcn-icon-baix-medium"></i></span></a>
+                <ul class="dropdown-menu" role="menu">
+                    <li class="submenu-header">
+						<a data-toggle="dropdown" href="#"><i class="arrow bcn-icon-esquerra-medium"></i> Projectes de Difusió</a>
+					<li aria-controls="main-menu-ul" aria-checked="false" class="first">
+						<a href="/ca/repte-barcelona-dades-obertes"><span>Repte Barcelona Dades Obertes</span></a>
+					</li>
+                    <li aria-controls="main-menu-ul" aria-checked="false">
+						<a href="/ca/data-viz-kobe-home"><span>World Data Viz Challenge Barcelona-Kobe</span></a>
+					</li>
+                </ul> 
+				</li>
+			</li>
+						
+			
+			
+			
+			
+          </ul>
+        </nav>
+      
+
+    </div>
+  </div>
+</header>
+</div>
+
+
+  
+    <div role="main">
+      <div id="content" class="container">
+        
+          
+            
+            <div class="flash-messages">
+              
+                
+              
+            </div>
+          
+          
+
+          
+            
+            <div class="toolbar">
+              
+                
+                  <ol class="breadcrumb">
+                    
+ <li class="home"><a href="/ca/"><i class="icon-home"></i><span> Inici</span></a></li>
+                    
+  
+
+    
+    
+      
+	  
+	  
+      
+      
+          <li><a href="/data/ca/organization/entorn-urba">Ciutat i serveis</a></li>
+      
+      <li><a href="/data/ca/organization/transport">Transport</a></li>
+    
+    <li><a href="/data/ca/dataset/carril-bici">Carrils Bici de la ciutat ...</a></li>
+  
+
+
+  <li class="active"><a href="">CARRIL_BICI.geojson</a></li>
+
+                  </ol>
+                
+              
+            </div>
+          
+          
+
+          <div class="row wrapper">
+
+            
+            
+
+  
+  
+    <section class="module module-resource">
+      
+      <div class="module-content">
+        <div class="actions resource-actions">
+          
+          <ul>
+            
+            
+            
+              <li>
+                <a class="resource-type-None" href="https://opendata-ajuntament.barcelona.cat/data/dataset/e3497ea4-0bae-4093-94a7-119df50a8a74/resource/4608cf0c-2f11-4a25-891f-c5afc3af82c5/download">
+                  
+                    <i class="icon icon-download"></i> <span>Descarregar</span>
+                  
+                </a>
+              </li>
+            
+            
+              
+              <li>
+
+</li>
+            
+            
+          </ul>
+          
+        </div>
+        
+          <h1 class="page-heading">CARRIL_BICI.geojson</h1>
+	  <!-- 
+          
+            
+              <p class="muted ellipsis">URL: <a href="https://opendata-ajuntament.barcelona.cat/data/dataset/e3497ea4-0bae-4093-94a7-119df50a8a74/resource/4608cf0c-2f11-4a25-891f-c5afc3af82c5/download" title="https://opendata-ajuntament.barcelona.cat/data/dataset/e3497ea4-0bae-4093-94a7-119df50a8a74/resource/4608cf0c-2f11-4a25-891f-c5afc3af82c5/download">https://opendata-ajuntament.barcelona.cat/data/dataset/e3497ea4-0bae-4093-94a7-119df50a8a74/resource/4608cf0c-2f11-4a25-891f-c5afc3af82c5/download</a></p>
+            
+           -->
+
+          <div class="prose notes" property="rdfs:label">
+            
+            
+              <!-- <h3>Del resum del conjunt de dades</h3>
+              <blockquote>Xarxa de carrils per a bicicletes de la ciutat de Barcelona</blockquote> -->
+              <p>Xarxa de carrils per a bicicletes de la ciutat de Barcelona</p>
+             
+            
+
+            
+
+    
+      <div class="share-dataset">
+		<span class="bcn-icon-comparteix share"></span>
+		<a class="bcn-icon-facebook facebook" href="https://www.facebook.com/sharer.php?u=https://opendata-ajuntament.barcelona.cat/data/ca/dataset/carril-bici/resource/4608cf0c-2f11-4a25-891f-c5afc3af82c5" target="_blank"><span>Facebook</span></a>
+		<a class="bcn-icon-twitter twitter" href="https://twitter.com/share?url=https://opendata-ajuntament.barcelona.cat/data/ca/dataset/carril-bici/resource/4608cf0c-2f11-4a25-891f-c5afc3af82c5" target="_blank"><span>Twitter</span></a>
+		<a class="bcn-icon-linkedin linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://opendata-ajuntament.barcelona.cat/data/ca/dataset/carril-bici/resource/4608cf0c-2f11-4a25-891f-c5afc3af82c5&title=&summary=&source="><span>LinkedIn</span></a>
+      </div>
+    
+
+
+            <p><span class="bcn-icon-altra-informacio"></span> 
+		 <strong>Dataset:</strong> <a href="/data/ca/dataset/carril-bici">Carrils Bici de la ciutat de Barcelona</a>
+          </div>
+        
+      </div>
+
+  
+  </div></div>
+  </section>
+  <div class="resource-preview">
+  <div class="container">
+    <div class="row">
+       <div class="span12">
+        
+            
+            
+
+
+  <ul class="nav nav-tabs nav-tabs-plain" >
+
+    
+      <li class="tab-info active">
+        <i class="icon icon-eye-open"></i>
+          Previsualització del recurs
+      </li>
+      <li class="tab-info">
+        <a href="#additional-info">
+	  <i class="icon icon-info-sign"></i>
+          Informació addicional
+        </a>
+      </li>
+  
+  
+
+  
+  
+
+  	
+    	
+
+
+  
+
+
+<li class="active" data-id="e6618bca-055f-4286-91a2-9d198864d65a">
+
+  <a href="/data/ca/dataset/carril-bici/resource/4608cf0c-2f11-4a25-891f-c5afc3af82c5?view_id=e6618bca-055f-4286-91a2-9d198864d65a" data-id="e6618bca-055f-4286-91a2-9d198864d65a">
+    <i class="icon icon-map-marker"></i>
+    GeoJSON
+  </a>
+</li>
+
+	
+
+  
+</ul>
+
+
+
+
+          <div class="module-content">
+            
+              <div class="resource-view">
+                
+                
+                
+                  
+                    
+                      
+                        
+
+<div id="view-e6618bca-055f-4286-91a2-9d198864d65a" class="resource-view" data-id="e6618bca-055f-4286-91a2-9d198864d65a" data-title="GeoJSON" data-description="">
+  <a class="btn pull-right"
+     href="#embed-e6618bca-055f-4286-91a2-9d198864d65a"
+     data-module="resource-view-embed"
+     data-module-id="e6618bca-055f-4286-91a2-9d198864d65a"
+     data-module-url="https://opendata-ajuntament.barcelona.cat/data/ca/dataset/carril-bici/resource/4608cf0c-2f11-4a25-891f-c5afc3af82c5/view/e6618bca-055f-4286-91a2-9d198864d65a">
+    <i class="icon-code"></i>
+    Incrustar
+  </a>
+  <p class="desc"></p>
+  <div class="m-top ckanext-datapreview">
+    
+    
+      <div class="data-viewer-error js-hide">
+        <p class="text-error">
+          <i class="icon-info-sign"></i>
+          La vista del recurs no està disponible en aquest moment.
+          <a href="#" data-toggle="collapse" data-target="#data-view-error">
+            Cliqueu aquí per a obtenir més informació
+          </a>
+        </p>
+        <p id="data-view-error" class="collapse"></p>
+        <p>
+          <a href="" class="btn btn-large resource-url-analytics" target="_blank">
+            <i class="icon-large icon-download"></i>
+            Descarregueu el recurs
+          </a>
+        </p>
+      </div>
+      
+        
+        
+          
+        
+      
+      <iframe src="https://opendata-ajuntament.barcelona.cat/data/ca/dataset/carril-bici/resource/4608cf0c-2f11-4a25-891f-c5afc3af82c5/view/e6618bca-055f-4286-91a2-9d198864d65a" frameborder="0" width="100%" data-module="data-viewer" allowfullscreen>
+        <p>El vostre navegador no suporta iframes.</p>
+      </iframe>
+    
+  </div>
+  <div id="embed-e6618bca-055f-4286-91a2-9d198864d65a" class="modal resource-view-embed hide">
+    <div class="modal-header">
+      <button type="button" class="close" data-dismiss="modal">&times;</button>
+      <h3>Incrustar vista del recurs</h3>
+    </div>
+    <div class="modal-body">
+      <p class="embed-content">Podeu copiar i enganxar el codi d&#39;incrustació en un CMS o blog que suporti codi HTML</p>
+      <div class="row-fluid">
+        <div class="span6">
+          
+  <div class="control-group control-full">
+    <label class="control-label" for="width">Amplada</label>
+    <div class="controls ">
+      
+    <input id="width" type="text" name="width" value="700" placeholder=""  />
+  
+      
+      
+    </div>
+  </div>
+
+
+        </div>
+        <div class="span6">
+          
+  <div class="control-group control-full">
+    <label class="control-label" for="height">Altura</label>
+    <div class="controls ">
+      
+    <input id="height" type="text" name="height" value="400" placeholder=""  />
+  
+      
+      
+    </div>
+  </div>
+
+
+        </div>
+      </div>
+      
+  
+  
+  <div class="control-group pre control-full">
+    <label class="control-label" for="code">Codi</label>
+    <div class="controls ">
+      
+    <textarea id="code" name="code" cols="20" rows="3" placeholder="" ></textarea>
+  
+      
+      
+    </div>
+  </div>
+
+
+    </div>
+  </div>
+</div>
+                      
+                    
+                  
+                
+              </div>
+            
+          </div>
+        
+      </div>
+      
+      
+  
+  
+      </div>
+    </div>
+  </div>
+<div id="resource-additional-info">
+<div id="content" class="container">
+
+
+            
+              
+                
+              <div class="primary span9">
+                
+                
+  
+    
+      <section class="module" id="additional-info">
+        
+  <div class="module-content">
+    <h2>Informació addicional</h2>
+    <table class="table table-striped table-bordered table-condensed" data-module="table-toggle-more">
+      <thead>
+        <tr>
+          <th scope="col">Camp</th>
+          <th scope="col">Descripció</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr>
+            <th scope="row">Format</th>
+            <td>GeoJSON</td>
+          </tr>
+		  
+          <tr>
+            <th scope="row">Mida(Kb)</th>
+            <td>550.74</td>
+          </tr>
+		  <tr>
+            <th scope="row">Llicència</th>
+            <td>
+
+
+  
+    
+      
+  
+    <a href="https://creativecommons.org/licenses/by/4.0/" rel="dc:rights">Creative Commons Attribution 4.0</a>
+  
+
+    
+  
+</td>
+          </tr>
+          <tr>
+            <th scope="row">Grau d&#39;obertura</th>
+            <td>
+<div class="qa openness-3">
+  
+    
+<span class="star-rating"><span class="star-rating-stars"><span class="icon icon-star"></span><span class="icon icon-star"></span><span class="icon icon-star"></span><span class="icon icon-star-empty"></span><span class="icon icon-star-empty"></span></span></span>
+ <br>
+    Motiu: El recurs té el format GeoJSON, és per això que rep 3 punts <br>
+  <span>Comprovat: 8 Desembre 2026</span><br>
+  
+</div>
+</td>
+          </tr>
+          <tr>
+            <th scope="row">Data primera publicació</th>
+            <td>13/06/2018</td>
+          </tr>
+          <tr>
+            <th scope="row">Última modificació</th>
+			
+			    <td>
+					Consultar &#34;Freqüència actualització&#34;
+				</td>
+			
+          </tr>
+
+        
+        <tr>
+                <th scope="row">Visualitza plànol</th>
+                <td>GeoJSON</td>
+              </tr><tr>
+                <th scope="row">Token requerit</th>
+                <td>No</td>
+              </tr><tr>
+            <th scope="row">Descàrregues totals per IP</th>
+            <td>3295</td>
+          </tr>
+		      <tr>
+            <th scope="row">Descàrregues totals</th>
+            <td>6069</td>
+          </tr></tbody>
+    </table>
+  </div>
+
+      </section>
+    
+  
+
+              </div>
+            
+              
+            
+
+            
+              
+                
+              <aside class="secondary span3">
+                
+                
+
+  
+    
+
+
+  
+    <section class="module module-narrow resources">
+      
+        
+          <h2 class="module-heading"><i class="icon-copy"></i> Recursos</h2>
+        
+        
+  <ul class="unstyled nav nav-simple">
+	
+	  <li class="nav-item active">
+		<a href="/data/ca/dataset/carril-bici/resource/4608cf0c-2f11-4a25-891f-c5afc3af82c5?inner_span=True">
+			<span  class="label pull-right">GeoJSON</span>
+			<span>CARRIL_BICI.geojson</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/09bd1eec-ba65-43c1-a52b-537933d99f46?inner_span=True">
+			<span  class="label pull-right">WMS</span>
+			<span>Carrils_Bici_WMS.wms</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/d2c3c0e4-d2ff-489e-8aaf-af3f67bf0c0e?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2026_1T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/daf37916-97eb-47e7-a004-feb04f2b988e?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2026_2T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/c50c27f8-ebea-4e03-bc56-3df58322b8a4?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2026_3T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/14f5db7e-9da0-4e64-b337-e12e90583f3d?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2025_1T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/f9d19a1f-cf11-4f69-920f-efe36e2c14c9?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2025_2T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/9a83f831-73ec-4576-b1b3-5ae32d1cb24d?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2025_3T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/ed01f445-fd35-4002-971d-bdf177457961?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2025_4T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/7e8ac1f7-29f3-4b0e-8fae-1e5499259bc7?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2024_1T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/c3df0063-89ac-4691-8ef1-b59e9baa9120?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2024_2T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/7ccf9a25-34cc-4093-83cc-a63f5fc8a1ea?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2024_3T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/32708e35-9a96-45d6-8594-6c54315797e4?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2024_4T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/ba953155-2705-405d-acc9-aae82881f71b?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2023_1T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/7a0b6dfa-7512-4683-9b85-caa1a888463a?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2023_2T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/0407c196-8923-41ec-bbc5-f9727eb31a49?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2023_3T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/4366f39a-4961-4a78-83a2-90f3b67b494b?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2023_4T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/d1a76be5-f65f-4eb6-89bc-3f329c9b0720?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2022_1T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/0fb271b9-c12b-4f04-b499-ab0120de8371?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2022_2T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/5be8dee8-c1ac-4b5a-bc4b-25db8a2c70d6?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2022_3T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/076b88d0-6638-4cf7-bfd1-89bea91f9570?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2022_4T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/c8a38c27-5597-45e6-ac49-6ef31e11ca39?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2021_1T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/f9706708-5801-47a3-a1aa-d5e805e9b9d5?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2021_2T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/49e25082-afcb-458e-9550-9466f3207a56?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2021_3T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/f109ecdb-ffef-46d9-9f26-8662ad2d706e?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2021_4T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/0dd31be3-1f85-4754-871c-6f21f9e49576?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2020_1T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/08349a80-ed67-41e4-8823-b16eb6258619?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2020_2T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/21967f18-724b-48df-a4e2-62242325ba5a?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2020_3T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/bc5b3d9b-39ac-4249-b6ca-f0845929e9ba?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2020_4T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/1efffc97-5fba-4465-ae87-5800f3e5456c?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2019_1T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/8e36d573-4862-486e-b3d9-1392db5ef280?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2019_2T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/40f5578c-9474-4029-b0d2-73723c407f1e?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2019_3T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/57896dea-3fcf-4550-80c2-9027f0a33779?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2019_4T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/c1c8e165-69f3-4311-88bc-0f85def2b96d?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2018_1T_CARRIL_BICI.ZIP</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/5485112e-d01d-4454-8788-3914eecd7fa4?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2018_2T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/73c5735f-f66b-4481-b1a5-ee9d8def20b5?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2018_3T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/e46195d0-d08a-4942-b56d-4611ee51a0f0?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2018_4T_CARRIL_BICI.zip</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/7271d72d-546b-40b8-9ac5-4a2a2ff2ffc7?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2017_1T_CARRIL_BICI.ZIP</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/209d5b86-2c09-40bf-82d9-3f7713d56b52?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2017_2T_CARRIL_BICI.ZIP</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/f17abf23-f5ff-404b-afa7-e19f4fd5e59c?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2017_3T_CARRIL_BICI.ZIP</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/16d1417b-2571-4d73-a9a4-4352301f803b?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2017_4T_CARRIL_BICI.ZIP</span>
+		</a>
+	  </li>
+	
+	  <li class="nav-item">
+		<a href="/data/ca/dataset/carril-bici/resource/9f7f1668-88ad-4d81-b504-b609b4a5ce2b?inner_span=True">
+			<span  class="label pull-right">ZIP</span>
+			<span>2016_Abril_Carrils_Bic ...</span>
+		</a>
+	  </li>
+	
+  </ul>
+
+      
+    </section>
+  
+
+  
+
+
+              </aside>
+            
+              
+            
+          </div>
+        
+      </div>
+    </div>
+  
+    <footer class="site-footer">
+  <div class="container">
+    
+
+	
+
+
+    <div class="row">
+      <div class="span12 footer-links">
+        <span class="footer-logo"></span>
+        
+          <ul class="unstyled">
+            
+			  
+              <li>Ajuntament de Barcelona</li>
+			  <li><a href="/ca/user">El meu compte</a></li>
+			  
+              <li><a href="http://www.bcn.cat/cgi-bin/consultesIRIS?id=239">Contacteu-nos</a></li>
+			  
+			  
+			  
+			  
+			  <li><a href="http://ajuntament.barcelona.cat/accessibilitat/ca/">Accessibilitat</a></li>
+			  
+			  
+			  
+			  <li><a href="/ca/avis-legal">Avís legal</a></li>
+			  <li><a href="/ca/condicions-us">Condicions d&#39;ús<img src="/sites/all/themes/bcn_bootstrap/img/common/cc-by.png" alt="" style="height: 30px;" /></a></li>
+            
+          </ul>
+        
+      </div>
+    </div>
+</div>
+
+
+  </div>
+
+  
+    
+  
+</footer>
+  
+    
+    
+    
+      
+    
+  
+    
+
+      
+  <script>document.getElementsByTagName('html')[0].className += ' js';</script>
+<script type="text/javascript" src="/data/fanstatic/vendor/:version:2022-01-27T09:22:25.86/jquery.min.js"></script>
+<script type="text/javascript" src="/data/fanstatic/vendor/:version:2022-01-27T09:22:25.86/:bundle:bootstrap/js/bootstrap.min.js;jed.min.js;moment-with-locales.js;select2/select2.min.js"></script>
+<script type="text/javascript" src="/data/fanstatic/base/:version:2022-01-27T09:22:25.82/:bundle:plugins/jquery.inherit.min.js;plugins/jquery.proxy-all.min.js;plugins/jquery.url-helpers.min.js;plugins/jquery.date-helpers.min.js;plugins/jquery.slug.min.js;plugins/jquery.slug-preview.min.js;plugins/jquery.truncator.min.js;plugins/jquery.masonry.min.js;plugins/jquery.form-warning.min.js;sandbox.min.js;module.min.js;pubsub.min.js;client.min.js;notify.min.js;i18n.min.js;main.min.js;modules/select-switch.min.js;modules/slug-preview.min.js;modules/basic-form.min.js;modules/confirm-action.min.js;modules/api-info.min.js;modules/autocomplete.min.js;modules/custom-fields.min.js;modules/data-viewer.min.js;modules/table-selectable-rows.min.js;modules/resource-form.min.js;modules/resource-upload-field.min.js;modules/resource-reorder.min.js;modules/resource-view-reorder.min.js;modules/follow.min.js;modules/activity-stream.min.js;modules/dashboard.min.js;modules/resource-view-embed.min.js;view-filters.min.js;modules/resource-view-filters-form.min.js;modules/resource-view-filters.min.js;modules/table-toggle-more.min.js;modules/dataset-visibility.min.js;modules/media-grid.min.js;modules/image-upload.min.js"></script>
+<script type="text/javascript" src="/data/fanstatic/base/:version:2022-01-27T09:22:25.82/tracking.min.js"></script>
+<script type="text/javascript" src="/data/fanstatic/odatabcn/:version:2026-02-04T10:58:13.30/odatabcn_theme_hierarchy.js"></script></body>
+</html>

@@ -1,0 +1,480 @@
+var keycloak;
+var keycloakReady = jQuery.Deferred();
+var pendingKeycloakRefresh;
+
+var initOptions = {
+	onLoad: 'check-sso',
+	checkLoginIframe: true,
+	responseMode: 'fragment',
+	flow: 'standard',
+	token: localStorage.getItem('kc_token'),
+	refreshToken: localStorage.getItem('kc_refreshToken')
+};
+
+var bearerExcludedUrls = [
+    '/ca/inici-de-sessio',
+    '/es/inicio-de-sesion',
+    '/en/login'
+   ];
+
+var myProfileUrls = [
+	'/ca/el-meu-perfil',
+	'/es/mi-perfil',
+	'/en/my-profile'
+]	;
+
+jQuery.getScript("https://auth.tmb.cat/auth/js/keycloak.client.min.js")
+.done(function( script, textStatus ) {
+	
+	keycloak = Keycloak(pathTheme+'/js/keycloak/'+keycloakFile);
+
+    keycloak.onAuthSuccess = function () {
+        event('Auth Success');
+
+		// null: new login | "true": first-login actions pending | "false": session already initialized
+		var checkFirstLogin = localStorage.getItem('login');
+
+		if(checkFirstLogin == null) {
+			dataLayer.push({
+				'event': 'registration_login'
+			});
+		}
+
+    	updateLocalStorage(keycloak);
+    	
+        if(checkFirstLogin != "false"){
+        	localStorage.setItem('login', false);	
+        	if(uuid === undefined || uuid === null || uuid.length === 0){
+        		uuid = keycloak.tokenParsed.uuid;
+        		token = keycloak.token;
+        		
+        		//in case of redirection from other web and my-profile page, fill in the profile
+        		var pathName = window.location.pathname; 
+        		if(myProfileUrls.includes(pathName)){
+        			if (typeof fillEdit === 'function'){
+        				//load personal info
+        				fillEdit();
+        				
+        				//load points in "Dades personal"
+        				if(typeof successFuncPoints === 'function'){
+        					getUserPoints(uuid, successFuncPoints, errorFuncPoints, token);
+        				}
+        				
+        				//load points in "Els meus punts"
+        				if(typeof userPointView === 'function'){
+        					getUserPoints(uuid, userPointView, userPointViewError, token);
+        				}
+        				
+        				//load points history in "Els meus punts"
+        				if(typeof callAjax === 'function'){
+        					callAjax(varFirstResult, varMaxResults);
+        				}
+        				
+        				//load bonifications in "Bonificacions activas"
+        				if(typeof getBonificacions === 'function'){
+        					getBonificacions();
+        				}
+        			}
+        		}
+        	}
+        }
+
+        $(document).trigger('loginEvent');    	
+    };
+
+    keycloak.onAuthError = function (errorData) {
+        event("Auth Error: " + JSON.stringify(errorData) );
+        clearLocalStorage();
+    };
+
+    keycloak.onAuthRefreshSuccess = function () {
+        event('Auth Refresh Success');
+    };
+
+    keycloak.onAuthRefreshError = function () {
+        event('Auth Refresh Error');
+    };
+
+    keycloak.onAuthLogout = function () {
+        event('Auth Logout');
+        clearLocalStorage();  
+        
+    	//$('.jotmbe-flyout__action--logout').click();
+    };
+
+    keycloak.onTokenExpired = function () {
+        event('Access token expired.');
+        refreshToken(5);
+    };
+    
+    function doLogout() {
+    	
+	    const homeUrl = window.location.origin + "/" + language + "/home";
+	
+	    keycloak.logout({
+	        redirectUri: homeUrl
+	    });
+	}
+    
+    $('.jotmbe-flyout__action--logout').on('click', function (e) {
+    	if (e) e.preventDefault();
+	    e.preventDefault();
+	    doLogout();
+	});
+    
+    function checkTokenTimeLife() {	
+        if (keycloak.authenticated && keycloak.isTokenExpired(70)) {
+            refreshToken(70);
+        }
+    }
+    
+    $( document ).ready(function() {
+		
+    	var keycloakObj = keycloak.init(initOptions);
+    	
+    	keycloakObj.then(function(authenticated) {
+            if (!authenticated) {
+                clearLocalStorage();
+            }
+            keycloakReady.resolve(authenticated);
+    		$(document).trigger('keycloakLoadedEvent');    	
+    		
+    		var pathName = window.location.pathname; 
+//			console.log('authenticated:: ' +  authenticated);
+			if (authenticated){		
+				if(bearerExcludedUrls.includes(pathName)){				
+					var urlParams = new URLSearchParams(window.location.search);
+					// autologin from easypromos - make autologin to api
+					if(urlParams.has('origen')){
+						if('easypromos' === urlParams.get('origen') && urlParams.has('redirect')){
+							var redirect = urlParams.get('redirect');
+							var split = redirect.split('/');
+							var promotionId = split[split.length - 1];
+							var lt = easyPromosAPILogin(keycloak.tokenParsed.uuid, keycloak.tokenParsed.name, promotionId, urlParams.get('redirect'));
+						}
+					} else {
+						
+						if(urlParams.has('redirect')){
+							location.href = urlParams.get('redirect');
+						}else{
+							location.href = '/home';
+						}
+					}
+				}else{	
+					updateLocalStorage(keycloak);
+
+					checkTokenTimeLife();
+					if (fn60sec){
+//					console.log('-- clear interval --');
+						clearInterval(fn60sec);
+					}
+					var fn60sec = setInterval(checkTokenTimeLife, 60*1000); 
+                    window.addEventListener('pageshow', checkTokenTimeLife);
+                    document.addEventListener('visibilitychange', function () {
+                        if (!document.hidden) {
+                            checkTokenTimeLife();
+                        }
+                    });
+					
+					if(!userDataLoaded){
+						getUserSubscription();
+						setTimeout(function() {
+						loadUserData();
+						TJS.jotmbe.init();
+						
+						//Load Home customization
+						if ($.isFunction(window.getFavouritesMetro)) {
+							getFavouritesMetro();
+						} 
+						if ($.isFunction(window.getFavouritesLines)) {
+							getFavouritesLines();
+						}}, 500);
+					}
+					
+				}				 
+			}else{
+				
+				if(bearerExcludedUrls.includes(pathName)){
+					var urlParams = new URLSearchParams(window.location.search);
+					if(urlParams.has('origen') && 'easypromos' === urlParams.get('origen') && urlParams.has('redirect')){
+						var redirect = urlParams.get('redirect');
+						var split = redirect.split('/');
+						var promotionId = split[split.length - 1];
+						
+						keycloak.login({locale: language, ktTrackingId: 'easyPromos-'+promotionId});
+					} else {
+						keycloak.login();
+					}
+				}
+			}
+//			console.log('Init Success : ' + (authenticated ? 'Authenticated' : 'Not Authenticated'));
+		}).catch(function(error) {
+            keycloakReady.reject(error);
+            console.error('Keycloak initialization failed', error);
+		});
+    });
+
+})
+.fail(function( jqxhr, settings, exception ) {
+    keycloakReady.reject(exception);
+	console.log('--- keycloak.js not loaded');
+    console.log(exception);
+});
+
+function refreshToken(minValidity) {
+    if (!pendingKeycloakRefresh) {
+        pendingKeycloakRefresh = keycloak.updateToken(minValidity).then(function (refreshed) {
+            if (refreshed) {
+                updateLocalStorage(keycloak);
+            }
+            return refreshed;
+        });
+        pendingKeycloakRefresh.then(function () {
+            pendingKeycloakRefresh = null;
+        }, function (error) {
+            pendingKeycloakRefresh = null;
+            console.error('Keycloak token refresh failed', error);
+            if (!keycloak.authenticated || !keycloak.refreshToken) {
+                clearLocalStorage();
+                $('.jotmbe-flyout__action--logout').click();
+            }
+        });
+    }
+    return pendingKeycloakRefresh;
+}
+
+function getValidKeycloakToken() {
+    return Promise.resolve(keycloakReady.promise()).then(function () {
+        if (!keycloak.authenticated) {
+            return null;
+        }
+        if (keycloak.token && !keycloak.isTokenExpired()) {
+            if (localStorage.getItem('kc_token') === keycloak.token &&
+                TJS.velocity.getCookie("JoTMBeKCSession") !== keycloak.token) {
+                TJS.velocity.setCookie("JoTMBeKCSession", keycloak.token);
+            }
+            return keycloak.token;
+        }
+        return refreshToken(5).then(function () {
+            return keycloak.authenticated && keycloak.token && !keycloak.isTokenExpired()
+                ? keycloak.token : null;
+        }, function (error) {
+            if (!keycloak.authenticated || !keycloak.refreshToken) {
+                return null;
+            }
+            throw error;
+        });
+    });
+}
+
+function keycloakAjax(options) {
+    return getValidKeycloakToken().then(function (token) {
+        if (!token) {
+            options.error({status: 401}, 'error');
+            return;
+        }
+        options.headers.Authorization = 'Bearer ' + token;
+        jQuery.ajax(options);
+    }, function (error) {
+        options.error({status: 0}, 'error', error);
+    });
+}
+
+function output(data) {
+    if (typeof data === 'object') {
+        data = JSON.stringify(data, null, '  ');
+    }
+
+}
+
+function event(event) {
+   //console.log(event);
+}
+
+function appendIdentityTokens(value, tokens) {
+	if (value === null || value === undefined) {
+		return;
+	}
+
+	if (Object.prototype.toString.call(value) === '[object Array]') {
+		for (var i = 0; i < value.length; i++) {
+			appendIdentityTokens(value[i], tokens);
+		}
+		return;
+	}
+
+	if (Object.prototype.toString.call(value) === '[object Object]') {
+		for (var key in value) {
+			if (Object.prototype.hasOwnProperty.call(value, key)) {
+				tokens.push(String(key).trim().toLowerCase());
+				appendIdentityTokens(value[key], tokens);
+			}
+		}
+		return;
+	}
+
+	var normalized = String(value).trim().toLowerCase();
+	if (normalized) {
+		tokens.push(normalized);
+	}
+}
+
+function uniqueIdentityTokens(tokens) {
+	var unique = [];
+	for (var i = 0; i < tokens.length; i++) {
+		var token = tokens[i];
+		if (token && unique.indexOf(token) === -1) {
+			unique.push(token);
+		}
+	}
+	return unique;
+}
+
+function findSocialProvider(tokens, identityProviderClaim) {
+	var providers = ['google', 'facebook', 'apple'];
+
+	for (var i = 0; i < tokens.length; i++) {
+		var token = tokens[i];
+		for (var j = 0; j < providers.length; j++) {
+			if (token.indexOf(providers[j]) !== -1) {
+				return providers[j];
+			}
+		}
+	}
+
+	if (identityProviderClaim) {
+		for (var k = 0; k < providers.length; k++) {
+			if (identityProviderClaim.indexOf(providers[k]) !== -1) {
+				return providers[k];
+			}
+		}
+	}
+
+	return null;
+}
+
+function resolveSocialIdentityState(tokenParsed) {
+	tokenParsed = tokenParsed || {};
+	var tokens = [];
+	appendIdentityTokens(tokenParsed.user_identities, tokens);
+
+	var identityProviderClaim = String(tokenParsed.identity_provider || '').trim().toLowerCase();
+	if (identityProviderClaim) {
+		tokens.push(identityProviderClaim);
+	}
+
+	tokens = uniqueIdentityTokens(tokens);
+
+	var provider = findSocialProvider(tokens, identityProviderClaim);
+	var hasLocalPassword = tokens.indexOf('jotmbe') !== -1 || tokens.indexOf('local') !== -1 || tokens.indexOf('password') !== -1;
+	var social = !!provider;
+
+	return {
+		social: social,
+		provider: provider,
+		hasLocalPassword: hasLocalPassword,
+		missingTmbPassword: social && !hasLocalPassword,
+		rawIdentities: tokens.join(',')
+	};
+}
+
+
+function initKeycloakTMB(eventName){
+	keycloak.login({locale: language, ktBackUrl: location.href});
+}
+
+function clearLocalStorage(){
+	//localStorage.removeItem('keytoken');
+	localStorage.removeItem('kc_token');
+	localStorage.removeItem('kc_refreshToken');
+	//localStorage.removeItem('kc_tokenParsed');
+	localStorage.removeItem('tokenTimeLife');		
+	localStorage.removeItem('uuid');
+    localStorage.removeItem('mesjotmbe');
+    localStorage.removeItem('social');
+    localStorage.removeItem('socialProvider');
+	localStorage.removeItem('socialDetectionState');
+	localStorage.removeItem('user_identities');
+   
+    sessionStorage.removeItem('username');
+    sessionStorage.removeItem('email');
+    sessionStorage.removeItem('customer');
+    sessionStorage.removeItem('communications');
+    sessionStorage.removeItem('user_identities');
+    localStorage.removeItem('login');
+    localStorage.removeItem('perfilPercent');
+    localStorage.removeItem('updatedProfile');
+    deleteCookie("JoTMBeKCSession");
+    deleteCookie("JoTMBeSession");
+}
+
+function updateLocalStorage(keycloak){
+	//localStorage.setItem('keytoken', JSON.stringify(keycloak));
+	var tokenParsed = keycloak && keycloak.tokenParsed ? keycloak.tokenParsed : {};
+	var identityState = resolveSocialIdentityState(tokenParsed);
+	var userId = String(tokenParsed.uuid || '');
+	var email = String(tokenParsed.email || '');
+
+	localStorage.setItem('kc_token', keycloak.token);
+	localStorage.setItem('kc_refreshToken', keycloak.refreshToken);
+	//localStorage.setItem('kc_tokenParsed', JSON.stringify(keycloak.tokenParsed));
+	localStorage.setItem('tokenTimeLife', tokenParsed.exp);		
+	localStorage.setItem('uuid', userId);
+    sessionStorage.setItem('username', String(tokenParsed.name || ''));
+    sessionStorage.setItem('email', email);
+    sessionStorage.setItem('user_identities', identityState.rawIdentities);
+    localStorage.setItem('user_identities', identityState.rawIdentities);
+
+    if (identityState.social) {
+    	localStorage.setItem('social', 'true');
+    	if (identityState.provider) {
+    		localStorage.setItem('socialProvider', identityState.provider);
+    	}
+    	else {
+    		localStorage.removeItem('socialProvider');
+    	}
+    }
+    else {
+    	localStorage.removeItem('social');
+    	localStorage.removeItem('socialProvider');
+    }
+
+    localStorage.setItem('socialDetectionState', JSON.stringify({
+    	userId: userId,
+    	email: email,
+    	social: identityState.social,
+    	provider: identityState.provider || '',
+		hasLocalPassword: identityState.hasLocalPassword,
+    	missingTmbPassword: identityState.missingTmbPassword,
+    	identities: identityState.rawIdentities
+    }));
+
+    if (localStorage.getItem('login') == null) {
+    	localStorage.setItem('login', true);
+    }
+    TJS.velocity.setCookie("JoTMBeKCSession", keycloak.token);
+    deleteCookie("JoTMBeSession");
+}
+
+function easyPromosAPILogin(externalId, username, promotionId, redirect){
+	var json = {"promotionId": promotionId, "uuid": externalId, "username": username};
+	jQuery.ajax({
+		url: location.protocol+"//"+location.host+'/o/rest/easypromos/autologin',
+        type: 'POST',
+        data: JSON.stringify(json),
+        contentType: "application/json; charset=utf-8",
+        dataType: "json",
+        async: false,
+        success:function(data){
+        	var lt = data.data.lt;
+        	if(lt !== undefined && lt !== null && lt.length > 0){
+				location.href = redirect + '?lt=' + lt;
+			}
+		},
+		error:function(data){
+			console.error();
+			return null;
+		}
+    });
+    
+}
